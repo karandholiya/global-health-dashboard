@@ -6,18 +6,27 @@ An interactive dashboard that shows how health differs across the world and how 
 
 - **World map** of a chosen health indicator for any year
 - **Trends over time** for the countries you pick (e.g. India vs France)
-- **Top 10 / bottom 10** countries for the selected year
-- **Biggest improvers** over the last 20 years
-- **"Does money buy health?"**: scatter plot and correlation between two indicators, such as healthcare spending and life expectancy
+- **Country rankings** for the selected year, in the right direction for each indicator (e.g. lowest child mortality first)
+- **Biggest improvements** over the last 20 years, comparing only countries with data in both years
+- **Relationships between indicators**: scatter plot, trend line and Pearson correlation with the number of countries used, e.g. healthcare spending vs life expectancy
 
 ## Indicators
 
-| Indicator | Source |
-|---|---|
-| Life expectancy | UN World Population Prospects (via Our World in Data) |
-| Child mortality (under 5) | UN IGME (via Our World in Data) |
-| Healthcare spending per person | WHO Global Health Expenditure Database (via Our World in Data) |
-| Access to safely managed drinking water | WHO/UNICEF JMP (via Our World in Data) |
+| Indicator | Unit | Type | Better when | Source |
+|---|---|---|---|---|
+| Life expectancy | years | outcome | higher | UN World Population Prospects |
+| Child mortality (under 5) | % of children dying before 5 | outcome | lower | UN IGME |
+| Healthcare spending per person | international $ (PPP) | input | not ranked as better or worse | WHO Global Health Expenditure Database |
+| Safely managed drinking water | % of population | access | higher | WHO/UNICEF JMP |
+
+All indicator definitions live in one place: `src/indicators.py`.
+
+## Methodology
+
+- **Cleaning:** only real countries are kept (regions like "World" are removed). Missing or non-numeric values are dropped, never replaced with zero. Implausible values (e.g. life expectancy above 120) and duplicate country-year rows are removed. The app shows how many rows were removed and why.
+- **Rankings** follow each indicator's direction. Healthcare spending is an input, not a measure of health, so the app never calls the highest spender "best".
+- **Change** = value in the end year minus value in the start year, only for countries with data in both years. A fall in child mortality counts as an improvement.
+- **Correlation** is Pearson's r on the countries that have both values in the selected year (spending on a log scale). The app shows the number of countries and needs at least 10. Correlation is not causation.
 
 Data is downloaded live from [Our World in Data](https://ourworldindata.org) and cached for 24 hours.
 
@@ -36,7 +45,7 @@ Then open the link shown in the terminal (usually http://localhost:8501).
 
 ```bash
 pip install pytest
-python -m pytest
+pytest -q
 ```
 
 ## Project structure
@@ -45,9 +54,9 @@ python -m pytest
 global-health-dashboard/
 ├── app.py            # Streamlit dashboard (UI and charts)
 ├── src/
+│   ├── indicators.py # Indicator definitions: unit, source, direction, caveats
 │   └── data.py       # Data loading, cleaning and analysis functions
-├── tests/
-│   └── test_data.py  # Unit tests for the analysis functions
+├── tests/            # 39 unit tests (cleaning, rankings, changes, correlation); no internet needed
 └── requirements.txt
 ```
 
@@ -63,6 +72,7 @@ global-health-dashboard/
 - Add more indicators (vaccination rates, maternal mortality)
 - Add a simple forecast of life expectancy to 2030
 - Let users download the filtered data as CSV
+- Add a country profile page
 
 ---
 
