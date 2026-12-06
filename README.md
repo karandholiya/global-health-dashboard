@@ -4,11 +4,15 @@ An interactive dashboard that shows how health differs across the world and how 
 
 ## What it does
 
-- **World map** of a chosen health indicator for any year
-- **Trends over time** for the countries you pick (e.g. India vs France)
+- **Interactive 3D globe** (or flat map) of a chosen health indicator for any year
+- **Time-lapse**: play 30 years of change on the globe, with one fixed colour scale so years can be compared
+- **"What stands out"**: short findings generated from the data you select, each with its years and number of countries
+- **Country profile**: latest value of every indicator, with its year, against the median of all countries
+- **Compare countries**: side-by-side values for a chosen year and trends over time
 - **Country rankings** for the selected year, in the right direction for each indicator (e.g. lowest child mortality first)
 - **Biggest improvements** over the last 20 years, comparing only countries with data in both years
 - **Relationships between indicators**: scatter plot, trend line and Pearson correlation with the number of countries used, e.g. healthcare spending vs life expectancy
+- **CSV downloads** of exactly the data shown in each view
 
 ## Indicators
 
@@ -56,7 +60,7 @@ global-health-dashboard/
 ├── src/
 │   ├── indicators.py # Indicator definitions: unit, source, direction, caveats
 │   └── data.py       # Data loading, cleaning and analysis functions
-├── tests/            # 39 unit tests (cleaning, rankings, changes, correlation); no internet needed
+├── tests/            # 50 unit tests (cleaning, rankings, changes, correlation); no internet needed
 └── requirements.txt
 ```
 
@@ -71,8 +75,6 @@ global-health-dashboard/
 
 - Add more indicators (vaccination rates, maternal mortality)
 - Add a simple forecast of life expectancy to 2030
-- Let users download the filtered data as CSV
-- Add a country profile page
 
 ---
 
