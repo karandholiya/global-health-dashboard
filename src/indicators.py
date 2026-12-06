@@ -21,6 +21,7 @@ class Indicator:
     source: str
     caveat: str
     valid_range: tuple[float | None, float | None]  # plausible min and max values
+    unit_short: str = ""  # compact unit for sentences, e.g. "%" or "years"
 
     @property
     def has_direction(self) -> bool:
@@ -62,6 +63,7 @@ INDICATORS: dict[str, Indicator] = {
             caveat="Period life expectancy at birth: the average lifespan if today's death "
             "rates stayed the same for a whole life. It is not a forecast.",
             valid_range=(0, 120),
+            unit_short="years",
         ),
         Indicator(
             name="Child mortality (under 5)",
@@ -74,6 +76,7 @@ INDICATORS: dict[str, Indicator] = {
             caveat="For countries with weak death registration these are modelled estimates, "
             "so small differences between countries should not be over-read.",
             valid_range=(0, 100),
+            unit_short="%",
         ),
         Indicator(
             name="Healthcare spending per person",
@@ -86,6 +89,7 @@ INDICATORS: dict[str, Indicator] = {
             caveat="Spending is an input, not a measure of health or care quality. "
             "Higher spending is not automatically better, so it is never ranked as 'best'.",
             valid_range=(0, None),
+            unit_short="int-$",
         ),
         Indicator(
             name="Safely managed drinking water",
@@ -98,6 +102,7 @@ INDICATORS: dict[str, Indicator] = {
             caveat="'Safely managed' is a strict standard (on premises, available when needed, "
             "free from contamination). Many countries have no estimate for it.",
             valid_range=(0, 100),
+            unit_short="%",
         ),
     ]
 }

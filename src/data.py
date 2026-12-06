@@ -214,3 +214,118 @@ def correlation_strength(r: float) -> str:
     if size < 0.7:
         return "moderate"
     return "strong"
+
+
+def country_profile(tables: dict[str, pd.DataFrame], country: str) -> pd.DataFrame:
+    """One country's most recent value for each indicator, with the year it comes from.
+
+    Latest values can come from different years for different indicators, so the
+    year is always returned next to the value. As a reference, the median across
+    all countries for that SAME year is included, with how many countries it uses.
+    Indicators with no data for the country get an empty row rather than a zero.
+    """
+    rows = []
+    for name, df in tables.items():
+        own = df[(df["country"] == country)].dropna(subset=["value"])
+        if own.empty:
+            rows.append({"indicator": name, "latest_value": np.nan, "year": None,
+                         "median_all_countries": np.nan, "countries_that_year": 0})
+            continue
+        latest = own.loc[own["year"].idxmax()]
+        year = int(latest["year"])
+        same_year = _one_year(df, year)
+        rows.append({
+            "indicator": name,
+            "latest_value": float(latest["value"]),
+            "year": year,
+            "median_all_countries": float(same_year["value"].median()),
+            "countries_that_year": len(same_year),
+        })
+    out = pd.DataFrame(rows, columns=["indicator", "latest_value", "year", "median_all_countries", "countries_that_year"])
+    return out.astype({"year": "Int64"})
+
+
+def compare_countries(df: pd.DataFrame, countries: list[str], year: int) -> tuple[pd.DataFrame, list[str]]:
+    """Values of the chosen countries in one year, largest first.
+
+    Also returns the chosen countries that were left out because they have no
+    value for that year, so the app can say so instead of hiding them.
+    """
+    snap = _one_year(df, year)
+    shown = snap[snap["country"].isin(countries)][["country", "value"]]
+    missing = sorted(set(countries) - set(shown["country"]))
+    shown = shown.sort_values(["value", "country"], ascending=[False, True], kind="mergesort")
+    return shown.reset_index(drop=True), missing
+
+
+def _fmt(value: float, unit: str) -> str:
+    if unit == "%":
+        return f"{value:,.1f}%"
+    if unit == "int-$":
+        return f"${value:,.0f}"
+    return f"{value:,.1f} {unit}".strip()
+
+
+def _gap(value: float, unit: str) -> str:
+    """Differences between percentages are percentage points, not percent."""
+    return f"{value:,.1f} percentage points" if unit == "%" else _fmt(value, unit)
+
+
+def insights(df: pd.DataFrame, ind, year: int, start: int) -> list[str]:
+    """Short, factual observations about the selected indicator and years.
+
+    Every sentence states its year(s) and how many countries it is based on,
+    makes no causal claim, and never calls a country 'best overall'. Returns an
+    empty list when there is no data for the year.
+    """
+    snap = _one_year(df, year)
+    if snap.empty:
+        return []
+    u = ind.unit_short or ind.unit
+    out = []
+
+    top, bottom = ranking(df, year, ind.higher_is_better, n=1)
+    first = f"**{ind.top_label()}** in {year}: {top.loc[0, 'country']} ({_fmt(top.loc[0, 'value'], u)})"
+    if not bottom.empty:
+        gap = abs(top.loc[0, "value"] - bottom.loc[0, "value"])
+        first += (
+            f"; {ind.bottom_label().lower()}: {bottom.loc[0, 'country']} ({_fmt(bottom.loc[0, 'value'], u)}). "
+            f"A gap of {_gap(gap, u)} across {len(snap)} countries."
+        )
+    out.append(first)
+
+    if start < year:
+        a = _one_year(df, start).set_index("country")["value"]
+        b = _one_year(df, year).set_index("country")["value"]
+        both = pd.concat([a.rename("a"), b.rename("b")], axis=1, join="inner").dropna()
+        m = len(both)
+        if m:
+            movers = biggest_change(df, start, year, ind.higher_is_better, n=1)
+            row = movers.iloc[0]
+            word = "improvement" if ind.has_direction else "increase"
+            out.append(
+                f"**Biggest {word} since {start}:** {row['country']}, from {_fmt(row['start_value'], u)} "
+                f"to {_fmt(row['end_value'], u)}, out of {m} countries with data in both years."
+            )
+            diff = both["b"] - both["a"]
+            if ind.higher_is_better is True:
+                k, what = int((diff > 0).sum()), "improved"
+            elif ind.higher_is_better is False:
+                k, what = int((diff < 0).sum()), f"saw {ind.short} fall"
+            else:
+                k, what = int((diff > 0).sum()), "increased"
+            out.append(
+                f"**{k} of {m} countries ({k / m:.0%}) {what}** between {start} and {year}. "
+                f"Their median went from {_fmt(both['a'].median(), u)} to {_fmt(both['b'].median(), u)}."
+            )
+    return out
+
+
+def timelapse_years(years: list[int], end: int, span: int = 30, max_frames: int = 16) -> list[int]:
+    """Evenly spaced years for an animation, always ending on `end`."""
+    available = sorted(y for y in set(years) if end - span <= y <= end)
+    if not available:
+        return []
+    step = max(1, -(-len(available) // max_frames))  # ceiling division
+    picked = available[::-1][::step][::-1]
+    return picked
