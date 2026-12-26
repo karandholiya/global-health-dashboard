@@ -17,18 +17,21 @@ from src.snapshot import snapshot_dates
 
 TABS = {
     "overview": "🌍 Overview",
-    "rankings": "🏆 Rankings & change",
-    "forecast": "🔮 Forecast to 2030",
-    "groups": "🧩 Country groups",
-    "profile": "🔎 Country profile",
-    "compare": "⚖️ Compare countries",
+    "rankings": "🏆 Rankings",
+    "forecast": "🔮 Forecast",
+    "groups": "🧩 Groups",
+    "profile": "🔎 Country",
+    "compare": "⚖️ Compare",
     "relationships": "🔗 Relationships",
-    "about": "ℹ️ About the data",
+    "about": "ℹ️ About",
 }
 
 # Colours checked for colour-blind readers on this background. Fixed order, never reshuffled.
 BLUE, ORANGE, AQUA = "#338ced", "#e76624", "#00a888"
 OCEAN, NO_DATA, MUTED = "#0b1d33", "#3b3f46", "#9fb0c3"
+
+# Country shapes come from static/world_110m.json instead of Plotly's website, so maps never depend on it.
+MAP_CONFIG = {"topojsonURL": "app/static/"}
 
 
 @dataclass(frozen=True)

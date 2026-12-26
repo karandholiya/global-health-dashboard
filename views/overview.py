@@ -9,7 +9,7 @@ import streamlit as st
 
 from src.data import insights, ranking, timelapse_years
 from src.indicators import Indicator
-from views.common import Page, colour_scale, csv_button, hover_format, note_box, style_map
+from views.common import MAP_CONFIG, Page, colour_scale, csv_button, hover_format, note_box, style_map
 
 
 def world_map(snap: pd.DataFrame, ind: Indicator, globe: bool) -> go.Figure:
@@ -85,7 +85,7 @@ def render(page: Page) -> None:
         if snap.empty:
             st.info("No data for this year. Try another year in the sidebar.")
         else:
-            st.plotly_chart(world_map(snap, ind, page.globe), width="stretch")
+            st.plotly_chart(world_map(snap, ind, page.globe), width="stretch", config=MAP_CONFIG)
             tip = "Drag the globe to spin it, scroll to zoom. " if page.globe else ""
             st.caption(f"{tip}Grey countries have no data for {year}. Source: {ind.source}.")
     else:
@@ -94,7 +94,7 @@ def render(page: Page) -> None:
             st.info("Not enough years of data for a time-lapse. Try a later year.")
         else:
             st.subheader(f"{page.name}, {frames[0]} → {frames[-1]}")
-            st.plotly_chart(timelapse_map(page.df, ind, page.globe, frames), width="stretch")
+            st.plotly_chart(timelapse_map(page.df, ind, page.globe, frames), width="stretch", config=MAP_CONFIG)
             st.caption(
                 f"Press ▶ to play {len(frames)} snapshots. The colour scale is fixed across all years, so colours "
                 f"can be compared between frames. Grey = no data that year. Source: {ind.source}."

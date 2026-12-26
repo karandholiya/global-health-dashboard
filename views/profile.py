@@ -22,9 +22,9 @@ def metric_cards(profile: pd.DataFrame) -> None:
             if pd.isna(row.latest_value):
                 column.metric(row.indicator, "No data")
                 continue
-            column.metric(f"{row.indicator} ({row.year})", f"{row.latest_value:,.{ind.decimals}f}")
+            column.metric(row.indicator, f"{row.latest_value:,.{ind.decimals}f}")
             median = f"{row.median_all_countries:,.{ind.decimals}f}"
-            column.caption(f"{ind.unit} · median of {row.countries_that_year} countries: {median}")
+            column.caption(f"{ind.unit}, {row.year} · median of {row.countries_that_year} countries: {median}")
 
 
 def trend_chart(table: pd.DataFrame, name: str, country: str) -> None:

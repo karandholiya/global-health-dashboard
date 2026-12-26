@@ -1,12 +1,14 @@
 """Open the real app without a browser and visit every tab. Uses the stored data, no internet."""
 
+import tomllib
 from pathlib import Path
 
 import pytest
 from streamlit.testing.v1 import AppTest
 
+from src.data import latest_year_with_good_coverage, load_indicator
 from src.indicators import INDICATORS
-from views.common import TABS
+from views.common import MAP_CONFIG, TABS
 
 APP = str(Path(__file__).resolve().parent.parent / "app.py")
 
@@ -41,7 +43,8 @@ def test_year_goes_back_to_the_default_when_the_indicator_changes():
     app.slider(key="year").set_value(1900).run()
     app.selectbox(key="indicator").set_value("Adult obesity").run()
     check(app)
-    assert app.slider(key="year").value == 2024
+    newest = latest_year_with_good_coverage(load_indicator("Adult obesity")[0])
+    assert app.slider(key="year").value == newest
 
 
 def test_question_sets_the_filters():
@@ -69,3 +72,12 @@ def test_choices_survive_switching_tabs():
     app.run()
     check(app)
     assert app.multiselect(key="compare_countries").value == ["Japan"]
+
+
+def test_maps_use_the_stored_country_shapes():
+    """Without this file or setting, every map would be blank."""
+    root = Path(APP).parent
+    assert MAP_CONFIG == {"topojsonURL": "app/static/"}
+    assert (root / "static" / "world_110m.json").stat().st_size > 100_000
+    settings = tomllib.loads((root / ".streamlit" / "config.toml").read_text(encoding="utf-8"))
+    assert settings["server"]["enableStaticServing"] is True

@@ -27,6 +27,7 @@ def forecast_chart(history: pd.DataFrame, future: pd.DataFrame, model: str, ind:
     fig.add_scatter(
         x=[*chosen["year"], *chosen["year"][::-1]],
         y=[*chosen["high"], *chosen["low"][::-1]],
+        mode="lines",
         fill="toself",
         fillcolor=f"rgba{(*bytes.fromhex(COLOURS[model][1:]), 0.22)}",
         line={"width": 0},
@@ -34,13 +35,19 @@ def forecast_chart(history: pd.DataFrame, future: pd.DataFrame, model: str, ind:
         name=f"{COVERAGE:.0%} range ({model.lower()})",
     )
     fig.add_scatter(
-        x=history["year"], y=history["value"], line={"color": BLUE, "width": 2}, name="Data", hovertemplate=number
+        x=history["year"],
+        y=history["value"],
+        mode="lines",
+        line={"color": BLUE, "width": 2},
+        name="Data",
+        hovertemplate=number,
     )
     for name in (TREND, BOOSTING):
         path = future[future["model"] == name]
         fig.add_scatter(
             x=[last["year"], *path["year"]],
             y=[last["value"], *path["value"]],
+            mode="lines",
             line={"color": COLOURS[name], "width": 2.5 if name == model else 1.5, "dash": "dash"},
             opacity=1 if name == model else 0.6,
             name=name,
@@ -62,7 +69,7 @@ def error_section(name: str, ind: Indicator) -> None:
     span = f"{test['first_year']}–{test['last_year']}"
     st.subheader("How wrong has this been in the past?")
     st.markdown(
-        f"I pretended it was {test['first_year'] - 1}, let each method forecast {span}, and compared the result with "
+        f"Test: each method only gets data up to {test['first_year'] - 1}, forecasts {span}, and is then compared with "
         f"what really happened in {test['countries']} countries and territories."
     )
     left, right = st.columns(2)
@@ -103,6 +110,7 @@ def error_section(name: str, ind: Indicator) -> None:
         margin={"l": 0, "r": 0, "t": 10, "b": 0},
         legend={"orientation": "h", "y": -0.25},
         yaxis_rangemode="tozero",
+        xaxis_dtick=1,
     )
     right.plotly_chart(fig, width="stretch")
     st.info(

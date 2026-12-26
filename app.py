@@ -18,6 +18,7 @@ STYLE = """
 <style>
 [data-testid="stMetric"] {background: #111a2e; border: 1px solid #1e2a44; border-radius: 14px; padding: 14px 18px;}
 [data-testid="stMetricValue"] {font-size: 1.8rem;}
+[data-testid="stMetricLabel"], [data-testid="stMetricLabel"] * {white-space: normal !important; height: auto;}
 .insight {background: linear-gradient(135deg, #10263a, #111a2e); border-left: 4px solid #2dd4bf;
           border-radius: 10px; padding: 14px 18px; margin: 6px 0 18px 0;}
 .insight p {margin: 4px 0;}

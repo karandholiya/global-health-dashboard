@@ -93,7 +93,7 @@ def group_medians(values: pd.DataFrame, groups: pd.Series) -> pd.DataFrame:
     return medians
 
 
-def describe_group(group: int, values: pd.DataFrame, groups: pd.Series, threshold: float = 0.5) -> str:
+def describe_group(group: int, values: pd.DataFrame, groups: pd.Series, threshold: float = 0.5) -> list[str]:
     """Plain-language profile: what clearly sets this group apart from the average country.
 
     An indicator is mentioned if the group's average is at least `threshold`
@@ -101,14 +101,14 @@ def describe_group(group: int, values: pd.DataFrame, groups: pd.Series, threshol
     """
     average = standardise(values)[groups == group].mean()
     medians = group_medians(values, groups)
-    phrases = {"higher": [], "lower": []}
+    lines = []
     for name in average.abs().sort_values(ascending=False).index:
         if abs(average[name]) >= threshold:
             ind = INDICATORS[name]
-            text = f"{ind.short} ({ind.fmt(medians.loc[name, group])} vs {ind.fmt(medians.loc[name, 'all'])})"
-            phrases["higher" if average[name] > 0 else "lower"].append(text)
-    parts = [f"**{word.capitalize()}** {', '.join(items)}." for word, items in phrases.items() if items]
-    return " ".join(parts) or "Close to the average country on every indicator."
+            word = "Higher" if average[name] > 0 else "Lower"
+            own, overall = ind.fmt(medians.loc[name, group]), ind.fmt(medians.loc[name, "all"])
+            lines.append(f"{word} **{ind.short}**: {own} (all: {overall})")
+    return lines or ["Close to the average country on every indicator."]
 
 
 def similar_countries(values: pd.DataFrame, country: str, n: int = 5) -> list[str]:

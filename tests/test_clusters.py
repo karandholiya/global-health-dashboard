@@ -60,9 +60,9 @@ def test_medians_include_all_countries(values):
 
 
 def test_description_states_direction_and_numbers(values):
-    text = describe_group(3, values, pd.Series([1, 1, 2, 2, 3, 3], index=values.index))
-    assert text.startswith("**Lower**")
-    assert "life expectancy (55.5 years vs 71.5 years)" in text
+    lines = describe_group(3, values, pd.Series([1, 1, 2, 2, 3, 3], index=values.index))
+    assert "Lower **life expectancy**: 55.5 years (all: 71.5 years)" in lines
+    assert all(line.startswith("Lower") for line in lines)  # this group is lowest on all three
 
 
 def test_group_names_are_neutral():

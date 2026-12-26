@@ -10,3 +10,6 @@ chartCategoricalColors = ["#338ced", "#e76624", "#00a888", "#d28e05", "#e24d8b",
 
 [browser]
 gatherUsageStats = false
+
+[server]
+enableStaticServing = true # serves static/world_110m.json to the maps

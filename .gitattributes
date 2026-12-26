@@ -1,3 +1,4 @@
 # Keep snapshot files byte-for-byte as Our World in Data serves them (no Windows line endings).
 data/snapshot/* -text
 data/results/* -text
+static/*.json -text

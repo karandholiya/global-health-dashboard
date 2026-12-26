@@ -42,7 +42,7 @@ ALIASES = {
     "ivory coast": "Cote d'Ivoire", "czech republic": "Czechia", "turkiye": "Turkey", "holland": "Netherlands",
     "the netherlands": "Netherlands", "burma": "Myanmar", "swaziland": "Eswatini", "cabo verde": "Cape Verde",
     "timor-leste": "East Timor", "macedonia": "North Macedonia",
-}  # fmt: skip
+}
 FORECAST = r"forecast\w*|predict\w*|project(ed|ions?)|future|will|expected|by 20[2-9]\d"
 SIMILAR = r"similar|groups?|clusters?|alike|resembl\w+"
 CHANGE = r"improv\w+|progress\w*|chang\w+|fell|fall(en)?|drop\w*|r[io]sen?|increas\w+|decreas\w+|declin\w+|reduc\w+"
