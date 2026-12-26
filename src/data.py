@@ -17,8 +17,8 @@ import numpy as np
 import pandas as pd
 
 from src.indicators import INDICATORS
+from src.snapshot import OWID_URL
 
-OWID_URL = "https://ourworldindata.org/grapher/{slug}.csv?v=1&csvType=full"
 REQUIRED_COLUMNS = ("Entity", "Code", "Year")
 TIDY_COLUMNS = ["country", "code", "year", "value"]
 
