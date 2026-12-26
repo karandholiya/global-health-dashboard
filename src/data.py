@@ -35,7 +35,9 @@ class CleaningReport:
     rows_out: int = 0
 
 
-def clean(raw: pd.DataFrame, valid_range: tuple[float | None, float | None] = (None, None)) -> tuple[pd.DataFrame, CleaningReport]:
+def clean(
+    raw: pd.DataFrame, valid_range: tuple[float | None, float | None] = (None, None)
+) -> tuple[pd.DataFrame, CleaningReport]:
     """Turn a raw OWID table into tidy columns (country, code, year, value) plus a report.
 
     Rules:
@@ -117,7 +119,9 @@ def _one_year(df: pd.DataFrame, year: int) -> pd.DataFrame:
     return df[df["year"] == year].drop_duplicates(subset=["country"]).dropna(subset=["value"])
 
 
-def ranking(df: pd.DataFrame, year: int, higher_is_better: bool | None, n: int = 10) -> tuple[pd.DataFrame, pd.DataFrame]:
+def ranking(
+    df: pd.DataFrame, year: int, higher_is_better: bool | None, n: int = 10
+) -> tuple[pd.DataFrame, pd.DataFrame]:
     """Countries at each end of the ranking for one year.
 
     Returns (top, bottom). `top` starts with the highest value, unless lower is
@@ -129,7 +133,7 @@ def ranking(df: pd.DataFrame, year: int, higher_is_better: bool | None, n: int =
     descending = higher_is_better is not False
     snap = snap.sort_values(["value", "country"], ascending=[not descending, True], kind="mergesort")
     top = snap.head(n)
-    rest = snap.iloc[len(top):]
+    rest = snap.iloc[len(top) :]
     bottom = rest.iloc[::-1].head(n)
     return top.reset_index(drop=True), bottom.reset_index(drop=True)
 
@@ -230,20 +234,31 @@ def country_profile(tables: dict[str, pd.DataFrame], country: str) -> pd.DataFra
     for name, df in tables.items():
         own = df[(df["country"] == country)].dropna(subset=["value"])
         if own.empty:
-            rows.append({"indicator": name, "latest_value": np.nan, "year": None,
-                         "median_all_countries": np.nan, "countries_that_year": 0})
+            rows.append(
+                {
+                    "indicator": name,
+                    "latest_value": np.nan,
+                    "year": None,
+                    "median_all_countries": np.nan,
+                    "countries_that_year": 0,
+                }
+            )
             continue
         latest = own.loc[own["year"].idxmax()]
         year = int(latest["year"])
         same_year = _one_year(df, year)
-        rows.append({
-            "indicator": name,
-            "latest_value": float(latest["value"]),
-            "year": year,
-            "median_all_countries": float(same_year["value"].median()),
-            "countries_that_year": len(same_year),
-        })
-    out = pd.DataFrame(rows, columns=["indicator", "latest_value", "year", "median_all_countries", "countries_that_year"])
+        rows.append(
+            {
+                "indicator": name,
+                "latest_value": float(latest["value"]),
+                "year": year,
+                "median_all_countries": float(same_year["value"].median()),
+                "countries_that_year": len(same_year),
+            }
+        )
+    out = pd.DataFrame(
+        rows, columns=["indicator", "latest_value", "year", "median_all_countries", "countries_that_year"]
+    )
     return out.astype({"year": "Int64"})
 
 

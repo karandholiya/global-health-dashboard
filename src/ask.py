@@ -25,7 +25,10 @@ EXAMPLES = (
 # Patterns are tried from top to bottom, so specific ones come before general ones.
 INDICATOR_PATTERNS: tuple[tuple[str, str], ...] = (
     (r"maternal|mothers?|childbirth", "Maternal mortality"),
-    (r"(child|infant|under[ -]?(5|five))( mortality| deaths?)?|children (die|dying)|babies", "Child mortality (under 5)"),
+    (
+        r"(child|infant|under[ -]?(5|five))( mortality| deaths?)?|children (die|dying)|babies",
+        "Child mortality (under 5)",
+    ),
     (r"life ?expectanc(y|ies)|life ?spans?|longevity|live (the )?long(er|est)?|long do people live", "Life expectancy"),
     (r"(drinking |safe |clean )?water", "Safely managed drinking water"),
     (r"dtp3?|vaccin\w+|immuni[sz]\w+", "DTP3 vaccination coverage"),
@@ -36,12 +39,25 @@ INDICATOR_PATTERNS: tuple[tuple[str, str], ...] = (
     (r"(health ?(care)? )?(spend(ing|s)?|expenditures?|costs?)", "Healthcare spending per person"),
 )
 ALIASES = {
-    "usa": "United States", "u.s.": "United States", "america": "United States", "uk": "United Kingdom",
-    "britain": "United Kingdom", "great britain": "United Kingdom", "uae": "United Arab Emirates",
-    "drc": "Democratic Republic of Congo", "dr congo": "Democratic Republic of Congo",
-    "ivory coast": "Cote d'Ivoire", "czech republic": "Czechia", "turkiye": "Turkey", "holland": "Netherlands",
-    "the netherlands": "Netherlands", "burma": "Myanmar", "swaziland": "Eswatini", "cabo verde": "Cape Verde",
-    "timor-leste": "East Timor", "macedonia": "North Macedonia",
+    "usa": "United States",
+    "u.s.": "United States",
+    "america": "United States",
+    "uk": "United Kingdom",
+    "britain": "United Kingdom",
+    "great britain": "United Kingdom",
+    "uae": "United Arab Emirates",
+    "drc": "Democratic Republic of Congo",
+    "dr congo": "Democratic Republic of Congo",
+    "ivory coast": "Cote d'Ivoire",
+    "czech republic": "Czechia",
+    "turkiye": "Turkey",
+    "holland": "Netherlands",
+    "the netherlands": "Netherlands",
+    "burma": "Myanmar",
+    "swaziland": "Eswatini",
+    "cabo verde": "Cape Verde",
+    "timor-leste": "East Timor",
+    "macedonia": "North Macedonia",
 }
 FORECAST = r"forecast\w*|predict\w*|project(ed|ions?)|future|will|expected|by 20[2-9]\d"
 SIMILAR = r"similar|groups?|clusters?|alike|resembl\w+"

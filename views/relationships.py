@@ -56,7 +56,9 @@ def render(page: Page) -> None:
     merged = merge_indicators(x_loaded[0], page.df, year) if x_loaded else pd.DataFrame()
     n = len(merged)
     if n < MIN_PAIRS:
-        st.info(f"Only {n} countries have both indicators for {year}, too few to describe a relationship. Try another year.")
+        st.info(
+            f"Only {n} countries have both indicators for {year}, too few to describe a relationship. Try another year."
+        )
         return
 
     r = correlation(merged, log_x=x_ind.log_scale)

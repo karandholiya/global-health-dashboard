@@ -1,5 +1,5 @@
 # Everything needed to test the project and to rebuild the forecasts and groups.
 -r requirements.txt
 pytest~=9.2
-ruff~=0.14
+ruff~=0.17.8
 scikit-learn~=1.10

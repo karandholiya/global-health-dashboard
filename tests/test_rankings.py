@@ -6,9 +6,12 @@ from src.data import biggest_change, countries_compared, ranking
 LIFE = make([("France", 2020, 82.0), ("India", 2020, 70.0), ("Chad", 2020, 52.0), ("Japan", 2020, 84.0)])
 MORTALITY = make(
     [
-        ("Chad", 2000, 18.0), ("Chad", 2020, 11.0),
-        ("India", 2000, 9.0), ("India", 2020, 3.0),
-        ("France", 2000, 0.5), ("France", 2020, 0.4),
+        ("Chad", 2000, 18.0),
+        ("Chad", 2020, 11.0),
+        ("India", 2000, 9.0),
+        ("India", 2020, 3.0),
+        ("France", 2000, 0.5),
+        ("France", 2020, 0.4),
         ("Peru", 2020, 1.4),  # no 2000 value
     ]
 )

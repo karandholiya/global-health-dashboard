@@ -3,11 +3,16 @@ from conftest import make
 from src.data import insights, timelapse_years
 from src.indicators import INDICATORS
 
-MORT = make([
-    ("Chad", 2000, 18.0), ("Chad", 2020, 11.0),
-    ("India", 2000, 9.0), ("India", 2020, 3.0),
-    ("France", 2000, 0.5), ("France", 2020, 0.6),
-])
+MORT = make(
+    [
+        ("Chad", 2000, 18.0),
+        ("Chad", 2020, 11.0),
+        ("India", 2000, 9.0),
+        ("India", 2020, 3.0),
+        ("France", 2000, 0.5),
+        ("France", 2020, 0.6),
+    ]
+)
 SPEND = make([("A", 2000, 100.0), ("A", 2020, 300.0), ("B", 2000, 900.0), ("B", 2020, 800.0)])
 
 
@@ -20,7 +25,10 @@ def test_insights_for_lower_is_better():
 
 
 def test_insights_never_say_best_or_cause():
-    for ind, df in [(INDICATORS["Healthcare spending per person"], SPEND), (INDICATORS["Child mortality (under 5)"], MORT)]:
+    for ind, df in [
+        (INDICATORS["Healthcare spending per person"], SPEND),
+        (INDICATORS["Child mortality (under 5)"], MORT),
+    ]:
         joined = " ".join(insights(df, ind, 2020, 2000)).lower()
         assert "best" not in joined and "cause" not in joined
 

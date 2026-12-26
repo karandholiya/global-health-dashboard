@@ -1,6 +1,7 @@
-# Every Monday: download the newest data, test it, and commit it only if something changed.
-# Nothing is committed unless every indicator passes its checks.
-name: Refresh data snapshot
+# Every Monday: download the newest data, recompute the forecasts and groups, test everything,
+# and commit the result only if something changed. If any step fails, nothing is committed
+# and the live app keeps its current data.
+name: Refresh data
 
 on:
   schedule:
@@ -13,24 +14,30 @@ permissions:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
-      - run: pip install -r requirements.txt pytest
+          cache-dependency-path: requirements*.txt
+      - run: pip install -r requirements-dev.txt
       - run: python -m scripts.refresh_snapshot
-      - run: pytest -q
-      - name: Commit new data
+      - name: Stop here if there is no new data
+        id: data
         run: |
           git add data/snapshot
-          if git diff --cached --quiet; then
-            echo "No new data this week."
-            exit 0
-          fi
+          if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; else echo "changed=true" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.data.outputs.changed == 'true'
+        run: python -m scripts.build_models
+      - if: steps.data.outputs.changed == 'true'
+        run: pytest -q
+      - name: Commit new data
+        if: steps.data.outputs.changed == 'true'
+        run: |
           git config user.name "${{ github.repository_owner }}"
           git config user.email "${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com"
-          git commit -m "Refresh data snapshot (automated)"
+          git add data
+          git commit -m "Refresh data, forecasts and groups (automated)"
           git push

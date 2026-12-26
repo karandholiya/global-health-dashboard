@@ -5,8 +5,20 @@ import pytest
 from src.ask import EXAMPLES, answer, find_countries, find_indicators
 
 COUNTRIES = [
-    "Brazil", "Congo", "Cote d'Ivoire", "Democratic Republic of Congo", "France", "Guinea", "India", "Japan", "Niger",
-    "Nigeria", "Oman", "Papua New Guinea", "United Kingdom", "United States",
+    "Brazil",
+    "Congo",
+    "Cote d'Ivoire",
+    "Democratic Republic of Congo",
+    "France",
+    "Guinea",
+    "India",
+    "Japan",
+    "Niger",
+    "Nigeria",
+    "Oman",
+    "Papua New Guinea",
+    "United Kingdom",
+    "United States",
 ]
 CHILD, LIFE, SPEND = "Child mortality (under 5)", "Life expectancy", "Healthcare spending per person"
 

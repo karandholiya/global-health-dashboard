@@ -67,7 +67,9 @@ def test_description_states_direction_and_numbers(values):
 
 def test_group_names_are_neutral():
     assert [group_name(g, 3) for g in (1, 2, 3)] == [
-        "Group 1: longest lives", "Group 2: in between", "Group 3: shortest lives",
+        "Group 1: longest lives",
+        "Group 2: in between",
+        "Group 3: shortest lives",
     ]
 
 
