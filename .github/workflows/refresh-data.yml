@@ -1,0 +1,36 @@
+# Every Monday: download the newest data, test it, and commit it only if something changed.
+# Nothing is committed unless every indicator passes its checks.
+name: Refresh data snapshot
+
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch: # adds a "Run workflow" button on GitHub
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt pytest
+      - run: python -m scripts.refresh_snapshot
+      - run: pytest -q
+      - name: Commit new data
+        run: |
+          git add data/snapshot
+          if git diff --cached --quiet; then
+            echo "No new data this week."
+            exit 0
+          fi
+          git config user.name "${{ github.repository_owner }}"
+          git config user.email "${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com"
+          git commit -m "Refresh data snapshot (automated)"
+          git push
