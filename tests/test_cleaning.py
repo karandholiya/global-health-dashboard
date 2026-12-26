@@ -89,24 +89,25 @@ def test_latest_year_with_good_coverage(raw_life):
     assert latest_year_with_good_coverage(df.iloc[0:0]) is None
 
 
-def test_load_indicator_uses_configured_slug_without_internet(monkeypatch, raw_life):
-    seen = {}
+def test_load_indicator_uses_its_slug_and_valid_range(monkeypatch, raw_life):
+    seen = []
 
-    def fake_read_csv(url, **kwargs):
-        seen["url"] = url
-        return raw_life
+    def fake_load_raw(slug):
+        seen.append(slug)
+        return raw_life, "snapshot"
 
-    monkeypatch.setattr(data.pd, "read_csv", fake_read_csv)
-    df, report = load_indicator("Life expectancy")
-    assert "life-expectancy.csv" in seen["url"]
+    monkeypatch.setattr(data, "load_raw", fake_load_raw)
+    df, report, origin = load_indicator("Life expectancy")
+    assert seen == ["life-expectancy"]
     assert report.out_of_range_removed == 1  # the indicator's valid range was applied
+    assert origin == "snapshot"
     assert not df.empty
 
 
 def test_load_indicator_passes_on_network_errors(monkeypatch):
-    def broken(url, **kwargs):
+    def broken(slug):
         raise OSError("no internet")
 
-    monkeypatch.setattr(data.pd, "read_csv", broken)
+    monkeypatch.setattr(data, "load_raw", broken)
     with pytest.raises(OSError):
         load_indicator("Life expectancy")

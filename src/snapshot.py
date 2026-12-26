@@ -9,6 +9,7 @@ from __future__ import annotations
 import io
 import json
 import urllib.request
+from collections.abc import Callable
 from pathlib import Path
 
 import pandas as pd
@@ -39,3 +40,19 @@ def snapshot_dates(folder: Path = SNAPSHOT_DIR) -> dict[str, str]:
     """For each stored indicator, the day (YYYY-MM-DD) its current data was downloaded."""
     path = folder / DATES_FILE
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+
+
+def load_raw(
+    slug: str,
+    folder: Path = SNAPSHOT_DIR,
+    fetch: Callable[[str], bytes] = download_raw,
+) -> tuple[pd.DataFrame, str]:
+    """Raw table for one indicator, and where it came from: "snapshot" or "live".
+
+    Use the stored file if it is there and readable. Otherwise download the data.
+    If the download fails too, its OSError reaches the caller, which shows the error.
+    """
+    try:
+        return pd.read_csv(snapshot_path(slug, folder)), "snapshot"
+    except (OSError, ValueError):  # file missing, or damaged so pandas cannot read it
+        return parse(fetch(slug)), "live"

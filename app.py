@@ -27,6 +27,7 @@ from src.data import (
     timelapse_years,
 )
 from src.indicators import INDICATORS
+from src.snapshot import snapshot_dates
 
 MIN_PAIRS = 10  # fewer countries than this is too small a sample to describe a relationship
 MAX_COMPARE = 8  # more lines than this become unreadable
@@ -50,11 +51,13 @@ st.markdown(
 
 
 # ---------- Data loading ----------
-@st.cache_data(show_spinner="Downloading data from Our World in Data…", ttl=24 * 3600)
+@st.cache_data(show_spinner="Loading data…", ttl=24 * 3600)
 def get(name: str):
-    """Download and clean one indicator. Cached for 24 hours, so filters don't re-download."""
-    df, report = load_indicator(name)
-    return df, report, datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    """Load and clean one indicator. Cached for 24 hours, so changing a filter is instant."""
+    df, report, origin = load_indicator(name)
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    day = snapshot_dates().get(INDICATORS[name].slug, "unknown date") if origin == "snapshot" else today
+    return df, report, day
 
 
 def try_get(name: str):
@@ -62,7 +65,7 @@ def try_get(name: str):
     try:
         return get(name)
     except OSError as err:
-        st.error(f"Could not download '{name}' from Our World in Data ({err}). Check your internet connection and reload.")
+        st.error(f"Could not download '{name}' from Our World in Data ({err}). Please try again in a few minutes.")
     except ValueError as err:
         st.error(f"The '{name}' data arrived in an unexpected format ({err}).")
     return None
@@ -163,7 +166,7 @@ years = sorted(df["year"].unique())
 year = st.sidebar.slider("Year", int(years[0]), int(years[-1]), latest_year_with_good_coverage(df))
 globe = st.sidebar.radio("Map style", ["3D globe", "Flat map"], horizontal=True) == "3D globe"
 st.sidebar.caption(f"Unit: {ind.unit}")
-st.sidebar.caption(f"Data downloaded {loaded_at}, refreshed every 24 h.")
+st.sidebar.caption(f"Data from {loaded_at}, checked weekly for updates.")
 
 countries = sorted(df["country"].unique())
 snap = df[df["year"] == year]
@@ -410,7 +413,7 @@ with tab_about:
         f"{report.missing_values_removed:,} missing values, {report.out_of_range_removed:,} implausible values and "
         f"{report.duplicates_removed:,} duplicates; {report.rows_out:,} rows used."
     )
-    st.caption(f"Data downloaded {loaded_at} and cached for up to 24 hours.")
+    st.caption(f"Data downloaded from Our World in Data on {loaded_at}. A weekly job checks for newer data.")
 
 st.divider()
 st.caption("Built by Karan Dholiya · AI & Data student at aivancity, Paris · Python, pandas, Plotly, Streamlit")

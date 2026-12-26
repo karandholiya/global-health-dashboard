@@ -17,7 +17,7 @@ import numpy as np
 import pandas as pd
 
 from src.indicators import INDICATORS
-from src.snapshot import OWID_URL
+from src.snapshot import load_raw
 
 REQUIRED_COLUMNS = ("Entity", "Code", "Year")
 TIDY_COLUMNS = ["country", "code", "year", "value"]
@@ -89,14 +89,16 @@ def tidy(raw: pd.DataFrame) -> pd.DataFrame:
     return clean(raw)[0]
 
 
-def load_indicator(name: str) -> tuple[pd.DataFrame, CleaningReport]:
-    """Download one indicator and return the clean table and its cleaning report.
+def load_indicator(name: str) -> tuple[pd.DataFrame, CleaningReport, str]:
+    """Load one indicator: the clean table, its cleaning report, and "snapshot" or "live".
 
-    Raises OSError if the download fails and ValueError if the file has an unexpected format.
+    Raises OSError if there is no stored copy and the download fails, and
+    ValueError if the file has an unexpected format.
     """
     ind = INDICATORS[name]
-    raw = pd.read_csv(OWID_URL.format(slug=ind.slug), storage_options={"User-Agent": "Mozilla/5.0"})
-    return clean(raw, ind.valid_range)
+    raw, origin = load_raw(ind.slug)
+    df, report = clean(raw, ind.valid_range)
+    return df, report, origin
 
 
 def latest_year_with_good_coverage(df: pd.DataFrame, min_countries: int = 100) -> int | None:
