@@ -16,7 +16,7 @@ from dataclasses import dataclass
 import numpy as np
 import pandas as pd
 
-from src.indicators import INDICATORS
+from src.indicators import INDICATORS, Indicator
 from src.snapshot import load_raw
 
 REQUIRED_COLUMNS = ("Entity", "Code", "Year")
@@ -260,20 +260,7 @@ def compare_countries(df: pd.DataFrame, countries: list[str], year: int) -> tupl
     return shown.reset_index(drop=True), missing
 
 
-def _fmt(value: float, unit: str) -> str:
-    if unit == "%":
-        return f"{value:,.1f}%"
-    if unit == "int-$":
-        return f"${value:,.0f}"
-    return f"{value:,.1f} {unit}".strip()
-
-
-def _gap(value: float, unit: str) -> str:
-    """Differences between percentages are percentage points, not percent."""
-    return f"{value:,.1f} percentage points" if unit == "%" else _fmt(value, unit)
-
-
-def insights(df: pd.DataFrame, ind, year: int, start: int) -> list[str]:
+def insights(df: pd.DataFrame, ind: Indicator, year: int, start: int) -> list[str]:
     """Short, factual observations about the selected indicator and years.
 
     Every sentence states its year(s) and how many countries it is based on,
@@ -283,16 +270,15 @@ def insights(df: pd.DataFrame, ind, year: int, start: int) -> list[str]:
     snap = _one_year(df, year)
     if snap.empty:
         return []
-    u = ind.unit_short or ind.unit
     out = []
 
     top, bottom = ranking(df, year, ind.higher_is_better, n=1)
-    first = f"**{ind.top_label()}** in {year}: {top.loc[0, 'country']} ({_fmt(top.loc[0, 'value'], u)})"
+    first = f"**{ind.top_label()}** in {year}: {top.loc[0, 'country']} ({ind.fmt(top.loc[0, 'value'])})"
     if not bottom.empty:
         gap = abs(top.loc[0, "value"] - bottom.loc[0, "value"])
         first += (
-            f"; {ind.bottom_label().lower()}: {bottom.loc[0, 'country']} ({_fmt(bottom.loc[0, 'value'], u)}). "
-            f"A gap of {_gap(gap, u)} across {len(snap)} countries."
+            f"; {ind.bottom_label().lower()}: {bottom.loc[0, 'country']} ({ind.fmt(bottom.loc[0, 'value'])}). "
+            f"A gap of {ind.fmt_gap(gap)} across {len(snap)} countries."
         )
     out.append(first)
 
@@ -306,8 +292,8 @@ def insights(df: pd.DataFrame, ind, year: int, start: int) -> list[str]:
             row = movers.iloc[0]
             word = "improvement" if ind.has_direction else "increase"
             out.append(
-                f"**Biggest {word} since {start}:** {row['country']}, from {_fmt(row['start_value'], u)} "
-                f"to {_fmt(row['end_value'], u)}, out of {m} countries with data in both years."
+                f"**Biggest {word} since {start}:** {row['country']}, from {ind.fmt(row['start_value'])} "
+                f"to {ind.fmt(row['end_value'])}, out of {m} countries with data in both years."
             )
             diff = both["b"] - both["a"]
             if ind.higher_is_better is True:
@@ -318,7 +304,7 @@ def insights(df: pd.DataFrame, ind, year: int, start: int) -> list[str]:
                 k, what = int((diff > 0).sum()), "increased"
             out.append(
                 f"**{k} of {m} countries ({k / m:.0%}) {what}** between {start} and {year}. "
-                f"Their median went from {_fmt(both['a'].median(), u)} to {_fmt(both['b'].median(), u)}."
+                f"Their median went from {ind.fmt(both['a'].median())} to {ind.fmt(both['b'].median())}."
             )
     return out
 

@@ -1,6 +1,12 @@
 {
   "annual-healthcare-expenditure-per-capita": "2026-12-26",
   "child-mortality": "2026-12-26",
+  "gdp-per-capita-worldbank": "2026-12-26",
   "life-expectancy": "2026-12-26",
-  "proportion-using-safely-managed-drinking-water": "2026-12-26"
+  "maternal-mortality-ratio-who-gho": "2026-12-26",
+  "physicians-per-1000-people": "2026-12-26",
+  "pm25-air-pollution": "2026-12-26",
+  "proportion-using-safely-managed-drinking-water": "2026-12-26",
+  "share-of-adults-defined-as-obese": "2026-12-26",
+  "share-of-children-immunized-dtp3": "2026-12-26"
 }
