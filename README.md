@@ -1,40 +1,94 @@
 # 🌍 Global Health Explorer
 
-An interactive dashboard that shows how health differs across the world and how it has changed over time, built with **Python, pandas, Plotly and Streamlit**.
+[![Tests](https://github.com/karandholiya/global-health-dashboard/actions/workflows/tests.yml/badge.svg)](https://github.com/karandholiya/global-health-dashboard/actions/workflows/tests.yml)
+
+An interactive dashboard that shows how health differs across the world, how it has changed, and where it is heading. It covers **10 indicators** for up to **241 countries and territories**, forecasts life expectancy and child mortality **to 2030**, and groups countries by health profile.
+
+Built with **Python, pandas, scikit-learn, Plotly and Streamlit**. Free to run, no API keys.
+
+![Tour of the dashboard](docs/demo.gif)
 
 ## What it does
 
-- **Interactive 3D globe** (or flat map) of a chosen health indicator for any year
-- **Time-lapse**: play 30 years of change on the globe, with one fixed colour scale so years can be compared
-- **"What stands out"**: short findings generated from the data you select, each with its years and number of countries
-- **Country profile**: latest value of every indicator, with its year, against the median of all countries
-- **Compare countries**: side-by-side values for a chosen year and trends over time
-- **Country rankings** for the selected year, in the right direction for each indicator (e.g. lowest child mortality first)
-- **Biggest improvements** over the last 20 years, comparing only countries with data in both years
-- **Relationships between indicators**: scatter plot, trend line and Pearson correlation with the number of countries used, e.g. healthcare spending vs life expectancy
-- **CSV downloads** of exactly the data shown in each view
+- **3D globe or flat map** of any indicator and year, with a **time-lapse** of 30 years on one fixed colour scale
+- **Forecast to 2030** with an uncertainty range, and the method's real past error shown next to it
+- **Country groups**: countries with a similar health profile, described in plain language, plus the closest matches for any country
+- **Ask the data**: type a question like "Compare India and France on life expectancy" and the matching chart opens (simple rules, no AI service)
+- **Rankings, biggest improvements, country profiles, comparisons and correlations**, each with its year and number of countries
+- **CSV download** of the data behind each view
+
+| Forecast with uncertainty | Countries grouped by health profile |
+|---|---|
+| ![Forecast](docs/forecast.png) | ![Groups](docs/groups.png) |
+
+## How good is the forecast?
+
+Test: each method only gets data up to 2009, forecasts 2010–2019, and is compared with what really happened.
+
+| Average error, 2010–2019 | Life expectancy (236 countries) | Child mortality (185 countries) |
+|---|---|---|
+| Nothing changes (baseline) | 1.74 years | 0.86 percentage points |
+| 30-year trend | 1.43 years | 0.55 percentage points |
+| **Gradient boosting** | **0.71 years** | **0.24 percentage points** |
+
+**Uncertainty ranges.** The textbook 80% range of the trend contained the real value only 58% (life expectancy) and 52% (child mortality) of the time, because one bad year is usually followed by another. The app therefore sizes its ranges from the methods' real past errors. In the test, these contained the real value 83–90% of the time for the trend and gradient boosting.
+
+*Figures from the data of December 2026. The app always shows the current ones.*
 
 ## Indicators
 
-| Indicator | Unit | Type | Better when | Source |
-|---|---|---|---|---|
-| Life expectancy | years | outcome | higher | UN World Population Prospects |
-| Child mortality (under 5) | % of children dying before 5 | outcome | lower | UN IGME |
-| Healthcare spending per person | international $ (PPP) | input | not ranked as better or worse | WHO Global Health Expenditure Database |
-| Safely managed drinking water | % of population | access | higher | WHO/UNICEF JMP |
+| Indicator | Unit | Better when | Source (via Our World in Data) |
+|---|---|---|---|
+| Life expectancy | years | higher | UN World Population Prospects |
+| Child mortality (under 5) | % of children | lower | UN IGME |
+| Maternal mortality | deaths per 100,000 live births | lower | WHO |
+| DTP3 vaccination coverage | % of one-year-olds | higher | WHO/UNICEF |
+| Physicians | per 1,000 people | higher | WHO, OECD, World Bank |
+| Safely managed drinking water | % of population | higher | WHO/UNICEF JMP |
+| Adult obesity | % of adults | lower | WHO |
+| Air pollution (PM2.5) | µg/m³ | lower | SatPM, Washington University in St. Louis |
+| Healthcare spending per person | international $ | not ranked (an input, not a result) | WHO |
+| GDP per capita | international $ | not ranked (context) | World Bank |
 
-All indicator definitions live in one place: `src/indicators.py`.
+All definitions, directions and caveats live in one file: `src/indicators.py`.
+
+## How it works
+
+```mermaid
+flowchart LR
+    OWID[Our World in Data] -->|every Monday| JOB[GitHub Actions job]
+    JOB -->|check files| SNAP[(data/snapshot)]
+    SNAP --> BUILD[scripts/build_models.py]
+    BUILD -->|forecasts, backtest, groups| RES[(data/results)]
+    SNAP --> APP[Streamlit app]
+    RES --> APP
+    OWID -.->|only if a stored file is missing or damaged| APP
+```
+
+- **Fast and independent:** the app reads files stored in this repository, so it starts quickly and keeps working if the data source is down.
+- **Safe updates:** a weekly job downloads new data, rejects broken files, recomputes the results and runs all tests. If anything fails, the live app keeps its current data.
+- **Models are trained ahead of time:** the app only reads the results and does not need scikit-learn.
 
 ## Methodology
 
-- **Cleaning:** only real countries are kept (regions like "World" are removed). Missing or non-numeric values are dropped, never replaced with zero. Implausible values (e.g. life expectancy above 120) and duplicate country-year rows are removed. The app shows how many rows were removed and why.
-- **Rankings** follow each indicator's direction. Healthcare spending is an input, not a measure of health, so the app never calls the highest spender "best".
-- **Change** = value in the end year minus value in the start year, only for countries with data in both years. A fall in child mortality counts as an improvement.
-- **Correlation** is Pearson's r on the countries that have both values in the selected year (spending on a log scale). The app shows the number of countries and needs at least 10. Correlation is not causation.
+- **Cleaning:** only countries and territories are kept (no regions like "World"). Missing values are dropped, never filled in or replaced with zero. Implausible values and duplicates are removed. The app reports how many rows were removed and why.
+- **Trend forecast:** a least-squares line through the last 30 years, continued from the latest value. Child mortality uses its logarithm, which means a constant yearly percentage change.
+- **Gradient boosting forecast:** one model for all countries. It predicts the change some years ahead from the current level and the change over the last 1, 5 and 10 years.
+- **No peeking:** in the test, models and ranges only use data up to 2009. The trend length and the way ranges are sized were chosen on 2000–2009, not on the test years.
+- **Groups:** k-means on 8 standardised health indicators, for 186 countries with complete data. Three groups is the largest number that stays stable when a random 20% of countries is left out (stability 0.95, against 0.75 for four groups).
+- **Correlation:** Pearson's r for at least 10 countries. Spending, GDP and mortality are compared on a log scale when they are on the horizontal axis.
 
-Data is downloaded live from [Our World in Data](https://ourworldindata.org) and cached for 24 hours.
+## Limitations
+
+- Forecasts only continue past patterns. They cannot foresee wars, pandemics or new policies, and the test years contain no global shock like COVID-19.
+- The forecast test is a little too kind: the UN has revised older figures since, so the methods saw smoother data than anyone had in 2009.
+- Many values are themselves estimates, especially maternal and child mortality where deaths are not registered.
+- The borders between country groups are gradual. Countries near a border could be in either group.
+- Correlation is not causation, and medians count every country once, whatever its population.
 
 ## Run it locally
+
+Needs Python 3.12 or newer. On Windows you can also double-click `run_dashboard.bat`.
 
 ```bash
 git clone https://github.com/karandholiya/global-health-dashboard.git
@@ -43,25 +97,36 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Then open the link shown in the terminal (usually http://localhost:8501).
-
-## Run the tests
+## Tests and data updates
 
 ```bash
-pip install pytest
-pytest -q
+pip install -r requirements-dev.txt
+pytest -q                            # 158 tests, no internet needed
+ruff check .                         # code style
+python -m scripts.refresh_snapshot   # download the newest data
+python -m scripts.build_models       # recompute forecasts and groups
 ```
+
+The tests cover the cleaning, rankings, forecasts, groups, question box, stored data files, and every tab of the real app. They run on every push.
 
 ## Project structure
 
 ```
 global-health-dashboard/
-├── app.py            # Streamlit dashboard (UI and charts)
+├── app.py              # Page layout, sidebar and question box
+├── views/              # One file per tab
 ├── src/
-│   ├── indicators.py # Indicator definitions: unit, source, direction, caveats
-│   └── data.py       # Data loading, cleaning and analysis functions
-├── tests/            # 50 unit tests (cleaning, rankings, changes, correlation); no internet needed
-└── requirements.txt
+│   ├── indicators.py   # Indicator definitions: unit, source, direction, caveats
+│   ├── data.py         # Cleaning, rankings, changes, correlation
+│   ├── snapshot.py     # Stored data first, live download as backup
+│   ├── forecast.py     # Forecasts, uncertainty ranges, backtest
+│   ├── clusters.py     # Country groups and similar countries
+│   ├── ask.py          # Question box rules
+│   └── results.py      # Reads and writes the precomputed results
+├── scripts/            # Refresh the data, rebuild the results
+├── data/               # Stored data and results
+├── tests/              # 158 tests
+└── .github/workflows/  # Tests on every push, weekly data refresh
 ```
 
 ## What I learned
@@ -71,11 +136,8 @@ global-health-dashboard/
 - Choosing the right chart for each question (map, line, ranking, scatter)
 - Why correlation is not causation: richer countries spend more on health *and* have better living conditions overall
 
-## Ideas for next steps
-
-- Add more indicators (vaccination rates, maternal mortality)
-- Add a simple forecast of life expectancy to 2030
-
 ---
+
+Data: [Our World in Data](https://ourworldindata.org) and the original providers listed above, whose own terms apply.
 
 Built by **Karan Dholiya**, AI & Data student at aivancity, Paris · [LinkedIn](https://www.linkedin.com/in/karan-dholiya-8b81b1418/)

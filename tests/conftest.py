@@ -1,7 +1,12 @@
 """Small, hand-made tables used by the tests. No test downloads anything."""
 
+import os
+
 import pandas as pd
 import pytest
+
+# The models in the tests are tiny. Using every processor core for them is much slower than using two.
+os.environ.setdefault("OMP_NUM_THREADS", "2")
 
 
 def make(rows):

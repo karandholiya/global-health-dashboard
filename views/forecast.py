@@ -57,6 +57,7 @@ def forecast_chart(history: pd.DataFrame, future: pd.DataFrame, model: str, ind:
         height=440,
         hovermode="x unified",
         yaxis_title=ind.unit,
+        xaxis_range=[history["year"].min(), END_YEAR + 0.5],
         legend={"orientation": "h", "y": -0.15},
         margin={"l": 0, "r": 0, "t": 10, "b": 0},
     )
