@@ -1,12 +1,16 @@
 # 🌍 Global Health Explorer
 
+### 👉 [Open the live dashboard](https://global-health-explorer.streamlit.app)
+
 [![Tests](https://github.com/karandholiya/global-health-dashboard/actions/workflows/tests.yml/badge.svg)](https://github.com/karandholiya/global-health-dashboard/actions/workflows/tests.yml)
 
 An interactive dashboard that shows how health differs across the world, how it has changed, and where it is heading. It covers **10 indicators** for up to **241 countries and territories**, forecasts life expectancy and child mortality **to 2030**, and groups countries by health profile.
 
 Built with **Python, pandas, scikit-learn, Plotly and Streamlit**. Free to run, no API keys.
 
-![Tour of the dashboard](docs/demo.gif)
+[![Tour of the dashboard](docs/demo.gif)](https://global-health-explorer.streamlit.app)
+
+*The free host puts the app to sleep when nobody visits for a while. If that happens, click the wake-up button and wait a moment.*
 
 ## What it does
 
