@@ -223,6 +223,7 @@ with tab_overview:
                 f"Press ▶ to play {len(frames)} snapshots. The colour scale is fixed across all years, so colours "
                 f"can be compared between frames. Grey = no data that year. Source: {ind.source}."
             )
+    if not snap.empty:
         csv_button(
             snap[["country", "code", "year", "value"]].rename(columns={"value": ind.unit}),
             f"Download {year} data (CSV)", f"{ind.slug}_{year}.csv", "dl_year",
