@@ -1,0 +1,114 @@
+{
+  "Life expectancy": {
+    "first_year": 2010,
+    "last_year": 2019,
+    "countries": 236,
+    "models": {
+      "Last value": {
+        "mae": 1.736,
+        "mae_by_years_ahead": [
+          0.584,
+          0.917,
+          1.147,
+          1.429,
+          1.671,
+          1.957,
+          2.175,
+          2.346,
+          2.53,
+          2.604
+        ],
+        "coverage": 0.851
+      },
+      "Trend": {
+        "mae": 1.429,
+        "mae_by_years_ahead": [
+          0.492,
+          0.743,
+          0.898,
+          1.089,
+          1.303,
+          1.616,
+          1.803,
+          2.018,
+          2.119,
+          2.204
+        ],
+        "coverage": 0.827
+      },
+      "Gradient boosting": {
+        "mae": 0.706,
+        "mae_by_years_ahead": [
+          0.337,
+          0.447,
+          0.472,
+          0.52,
+          0.61,
+          0.79,
+          0.888,
+          1.014,
+          0.974,
+          1.008
+        ],
+        "coverage": 0.858
+      }
+    },
+    "textbook_coverage": 0.582
+  },
+  "Child mortality (under 5)": {
+    "first_year": 2010,
+    "last_year": 2019,
+    "countries": 185,
+    "models": {
+      "Last value": {
+        "mae": 0.861,
+        "mae_by_years_ahead": [
+          0.371,
+          0.495,
+          0.628,
+          0.735,
+          0.826,
+          0.985,
+          1.089,
+          1.162,
+          1.169,
+          1.152
+        ],
+        "coverage": 0.892
+      },
+      "Trend": {
+        "mae": 0.55,
+        "mae_by_years_ahead": [
+          0.299,
+          0.353,
+          0.422,
+          0.468,
+          0.531,
+          0.645,
+          0.704,
+          0.736,
+          0.704,
+          0.637
+        ],
+        "coverage": 0.832
+      },
+      "Gradient boosting": {
+        "mae": 0.24,
+        "mae_by_years_ahead": [
+          0.136,
+          0.135,
+          0.156,
+          0.17,
+          0.204,
+          0.296,
+          0.322,
+          0.346,
+          0.308,
+          0.322
+        ],
+        "coverage": 0.902
+      }
+    },
+    "textbook_coverage": 0.523
+  }
+}

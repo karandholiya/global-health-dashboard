@@ -1,0 +1,1264 @@
+code,model,mae,indicator
+ABW,Last value,1.278,Life expectancy
+AFG,Last value,1.836,Life expectancy
+AGO,Last value,4.256,Life expectancy
+AIA,Last value,0.626,Life expectancy
+ALB,Last value,0.4083,Life expectancy
+AND,Last value,0.2445,Life expectancy
+ARE,Last value,0.4548,Life expectancy
+ARG,Last value,0.6771,Life expectancy
+ARM,Last value,1.376,Life expectancy
+ASM,Last value,1.866,Life expectancy
+ATG,Last value,0.6121,Life expectancy
+AUS,Last value,0.8811,Life expectancy
+AUT,Last value,1.052,Life expectancy
+AZE,Last value,2.054,Life expectancy
+BDI,Last value,3.435,Life expectancy
+BEL,Last value,1.056,Life expectancy
+BEN,Last value,0.823,Life expectancy
+BES,Last value,0.5856,Life expectancy
+BFA,Last value,2.681,Life expectancy
+BGD,Last value,2.77,Life expectancy
+BGR,Last value,0.9072,Life expectancy
+BHR,Last value,1.944,Life expectancy
+BHS,Last value,0.559,Life expectancy
+BIH,Last value,0.4951,Life expectancy
+BLM,Last value,0.9292,Life expectancy
+BLR,Last value,2.607,Life expectancy
+BLZ,Last value,0.809,Life expectancy
+BMU,Last value,1.057,Life expectancy
+BOL,Last value,1.372,Life expectancy
+BRA,Last value,1.404,Life expectancy
+BRB,Last value,0.5317,Life expectancy
+BRN,Last value,0.08392,Life expectancy
+BTN,Last value,2.395,Life expectancy
+BWA,Last value,4.614,Life expectancy
+CAF,Last value,32.34,Life expectancy
+CAN,Last value,0.7595,Life expectancy
+CHE,Last value,1.041,Life expectancy
+CHL,Last value,0.9712,Life expectancy
+CHN,Last value,1.482,Life expectancy
+CIV,Last value,3.169,Life expectancy
+CMR,Last value,2.93,Life expectancy
+COD,Last value,2.612,Life expectancy
+COG,Last value,2.025,Life expectancy
+COK,Last value,1.367,Life expectancy
+COL,Last value,1.423,Life expectancy
+COM,Last value,1.973,Life expectancy
+CPV,Last value,1.803,Life expectancy
+CRI,Last value,0.6416,Life expectancy
+CUB,Last value,0.2809,Life expectancy
+CUW,Last value,1.663,Life expectancy
+CYM,Last value,2.155,Life expectancy
+CYP,Last value,0.9071,Life expectancy
+CZE,Last value,1.232,Life expectancy
+DEU,Last value,0.7551,Life expectancy
+DJI,Last value,2.32,Life expectancy
+DMA,Last value,0.8888,Life expectancy
+DNK,Last value,1.564,Life expectancy
+DOM,Last value,1.358,Life expectancy
+DZA,Last value,1.136,Life expectancy
+ECU,Last value,1.189,Life expectancy
+EGY,Last value,1.163,Life expectancy
+ERI,Last value,2.413,Life expectancy
+ESH,Last value,1.989,Life expectancy
+ESP,Last value,1.08,Life expectancy
+EST,Last value,2.22,Life expectancy
+ETH,Last value,4.32,Life expectancy
+FIN,Last value,1.219,Life expectancy
+FJI,Last value,0.4369,Life expectancy
+FLK,Last value,0.9204,Life expectancy
+FRA,Last value,0.9992,Life expectancy
+FRO,Last value,0.7311,Life expectancy
+FSM,Last value,0.5543,Life expectancy
+GAB,Last value,1.758,Life expectancy
+GBR,Last value,0.8282,Life expectancy
+GEO,Last value,2.04,Life expectancy
+GGY,Last value,0.7782,Life expectancy
+GHA,Last value,1.998,Life expectancy
+GIB,Last value,0.8575,Life expectancy
+GIN,Last value,1.837,Life expectancy
+GLP,Last value,1.348,Life expectancy
+GMB,Last value,2.064,Life expectancy
+GNB,Last value,3.396,Life expectancy
+GNQ,Last value,2.508,Life expectancy
+GRC,Last value,0.5994,Life expectancy
+GRD,Last value,0.3901,Life expectancy
+GRL,Last value,1.432,Life expectancy
+GTM,Last value,1.283,Life expectancy
+GUF,Last value,0.8761,Life expectancy
+GUM,Last value,0.2508,Life expectancy
+GUY,Last value,1.509,Life expectancy
+HKG,Last value,1.463,Life expectancy
+HND,Last value,1.288,Life expectancy
+HRV,Last value,1.19,Life expectancy
+HTI,Last value,2.933,Life expectancy
+HUN,Last value,1.484,Life expectancy
+IDN,Last value,1.117,Life expectancy
+IMN,Last value,0.9268,Life expectancy
+IND,Last value,2.356,Life expectancy
+IRL,Last value,1.355,Life expectancy
+IRN,Last value,1.666,Life expectancy
+IRQ,Last value,1.655,Life expectancy
+ISL,Last value,0.7444,Life expectancy
+ISR,Last value,0.5869,Life expectancy
+ITA,Last value,0.9366,Life expectancy
+JAM,Last value,0.4124,Life expectancy
+JEY,Last value,0.2572,Life expectancy
+JOR,Last value,1.366,Life expectancy
+JPN,Last value,0.7643,Life expectancy
+KAZ,Last value,3.943,Life expectancy
+KEN,Last value,1.592,Life expectancy
+KGZ,Last value,2.058,Life expectancy
+KHM,Last value,2.295,Life expectancy
+KIR,Last value,0.05012,Life expectancy
+KNA,Last value,0.1657,Life expectancy
+KOR,Last value,1.765,Life expectancy
+KWT,Last value,1.781,Life expectancy
+LAO,Last value,3.172,Life expectancy
+LBN,Last value,0.805,Life expectancy
+LBR,Last value,0.9508,Life expectancy
+LBY,Last value,0.6703,Life expectancy
+LCA,Last value,0.2629,Life expectancy
+LIE,Last value,0.7453,Life expectancy
+LKA,Last value,5.426,Life expectancy
+LSO,Last value,5.949,Life expectancy
+LTU,Last value,1.822,Life expectancy
+LUX,Last value,1.091,Life expectancy
+LVA,Last value,1.704,Life expectancy
+MAC,Last value,1.188,Life expectancy
+MAF,Last value,0.9778,Life expectancy
+MAR,Last value,2.178,Life expectancy
+MCO,Last value,1.204,Life expectancy
+MDA,Last value,0.7956,Life expectancy
+MDG,Last value,0.9064,Life expectancy
+MDV,Last value,1.962,Life expectancy
+MEX,Last value,0.6079,Life expectancy
+MHL,Last value,0.8393,Life expectancy
+MKD,Last value,1.282,Life expectancy
+MLI,Last value,2.05,Life expectancy
+MLT,Last value,1.733,Life expectancy
+MMR,Last value,1.977,Life expectancy
+MNE,Last value,1.007,Life expectancy
+MNG,Last value,1.764,Life expectancy
+MNP,Last value,0.3575,Life expectancy
+MOZ,Last value,3.88,Life expectancy
+MRT,Last value,0.9939,Life expectancy
+MSR,Last value,0.478,Life expectancy
+MTQ,Last value,0.617,Life expectancy
+MUS,Last value,1.171,Life expectancy
+MWI,Last value,5.07,Life expectancy
+MYS,Last value,0.2367,Life expectancy
+MYT,Last value,1.082,Life expectancy
+NAM,Last value,4.338,Life expectancy
+NCL,Last value,1.297,Life expectancy
+NER,Last value,2.225,Life expectancy
+NGA,Last value,0.9662,Life expectancy
+NIC,Last value,1.37,Life expectancy
+NIU,Last value,1.037,Life expectancy
+NLD,Last value,0.7853,Life expectancy
+NOR,Last value,1.186,Life expectancy
+NPL,Last value,1.356,Life expectancy
+NRU,Last value,0.9529,Life expectancy
+NZL,Last value,0.9544,Life expectancy
+OMN,Last value,2.295,Life expectancy
+PAK,Last value,1.338,Life expectancy
+PAN,Last value,1.22,Life expectancy
+PER,Last value,2.366,Life expectancy
+PHL,Last value,0.7847,Life expectancy
+PLW,Last value,0.9093,Life expectancy
+PNG,Last value,1.502,Life expectancy
+POL,Last value,1.344,Life expectancy
+PRI,Last value,1.595,Life expectancy
+PRK,Last value,2.441,Life expectancy
+PRT,Last value,1.307,Life expectancy
+PRY,Last value,1.001,Life expectancy
+PSE,Last value,2.034,Life expectancy
+PYF,Last value,1.354,Life expectancy
+QAT,Last value,2.598,Life expectancy
+REU,Last value,1.643,Life expectancy
+ROU,Last value,1.251,Life expectancy
+RUS,Last value,2.597,Life expectancy
+RWA,Last value,3.242,Life expectancy
+SAU,Last value,1.859,Life expectancy
+SDN,Last value,1.576,Life expectancy
+SEN,Last value,2.366,Life expectancy
+SGP,Last value,1.238,Life expectancy
+SHN,Last value,0.3861,Life expectancy
+SLB,Last value,0.8737,Life expectancy
+SLE,Last value,4.169,Life expectancy
+SLV,Last value,0.8281,Life expectancy
+SMR,Last value,1.21,Life expectancy
+SOM,Last value,4.411,Life expectancy
+SPM,Last value,0.2192,Life expectancy
+SRB,Last value,1.323,Life expectancy
+SSD,Last value,8.046,Life expectancy
+STP,Last value,2.152,Life expectancy
+SUR,Last value,1.265,Life expectancy
+SVK,Last value,1.492,Life expectancy
+SVN,Last value,1.222,Life expectancy
+SWE,Last value,0.8079,Life expectancy
+SWZ,Last value,7.188,Life expectancy
+SXM,Last value,0.6657,Life expectancy
+SYC,Last value,0.1314,Life expectancy
+SYR,Last value,5.996,Life expectancy
+TCA,Last value,0.5765,Life expectancy
+TCD,Last value,1.545,Life expectancy
+TGO,Last value,2.13,Life expectancy
+THA,Last value,1.616,Life expectancy
+TJK,Last value,1.487,Life expectancy
+TKL,Last value,1.27,Life expectancy
+TKM,Last value,0.8925,Life expectancy
+TLS,Last value,1.869,Life expectancy
+TON,Last value,0.8512,Life expectancy
+TTO,Last value,1.249,Life expectancy
+TUN,Last value,0.5794,Life expectancy
+TUR,Last value,1.653,Life expectancy
+TUV,Last value,0.6929,Life expectancy
+TWN,Last value,0.9827,Life expectancy
+TZA,Last value,3.103,Life expectancy
+UGA,Last value,4.179,Life expectancy
+UKR,Last value,3.123,Life expectancy
+URY,Last value,0.484,Life expectancy
+USA,Last value,0.2897,Life expectancy
+UZB,Last value,1.562,Life expectancy
+VAT,Last value,1.232,Life expectancy
+VCT,Last value,0.2456,Life expectancy
+VEN,Last value,0.3303,Life expectancy
+VGB,Last value,0.3531,Life expectancy
+VIR,Last value,1.195,Life expectancy
+VNM,Last value,0.3816,Life expectancy
+VUT,Last value,0.7476,Life expectancy
+WLF,Last value,0.5716,Life expectancy
+WSM,Last value,1.589,Life expectancy
+YEM,Last value,0.5528,Life expectancy
+ZAF,Last value,5.869,Life expectancy
+ZMB,Last value,4.261,Life expectancy
+ZWE,Last value,7.965,Life expectancy
+ABW,Trend,0.8234,Life expectancy
+AFG,Trend,3.443,Life expectancy
+AGO,Trend,1.686,Life expectancy
+AIA,Trend,0.9765,Life expectancy
+ALB,Trend,1.44,Life expectancy
+AND,Trend,1.138,Life expectancy
+ARE,Trend,2.276,Life expectancy
+ARG,Trend,0.6844,Life expectancy
+ARM,Trend,0.2721,Life expectancy
+ASM,Trend,1.435,Life expectancy
+ATG,Trend,0.1925,Life expectancy
+AUS,Trend,0.5422,Life expectancy
+AUT,Trend,0.46,Life expectancy
+AZE,Trend,0.5834,Life expectancy
+BDI,Trend,1.764,Life expectancy
+BEL,Trend,0.202,Life expectancy
+BEN,Trend,1.263,Life expectancy
+BES,Trend,0.3823,Life expectancy
+BFA,Trend,1.315,Life expectancy
+BGD,Trend,0.2824,Life expectancy
+BGR,Trend,0.5534,Life expectancy
+BHR,Trend,0.739,Life expectancy
+BHS,Trend,0.6945,Life expectancy
+BIH,Trend,1.232,Life expectancy
+BLM,Trend,0.9055,Life expectancy
+BLR,Trend,3.09,Life expectancy
+BLZ,Trend,0.2781,Life expectancy
+BMU,Trend,0.4365,Life expectancy
+BOL,Trend,1.412,Life expectancy
+BRA,Trend,0.7623,Life expectancy
+BRB,Trend,0.03456,Life expectancy
+BRN,Trend,1.076,Life expectancy
+BTN,Trend,1.405,Life expectancy
+BWA,Trend,6.714,Life expectancy
+CAF,Trend,34.09,Life expectancy
+CAN,Trend,0.3428,Life expectancy
+CHE,Trend,0.2246,Life expectancy
+CHL,Trend,0.8859,Life expectancy
+CHN,Trend,0.6166,Life expectancy
+CIV,Trend,3.089,Life expectancy
+CMR,Trend,2.339,Life expectancy
+COD,Trend,0.702,Life expectancy
+COG,Trend,1.763,Life expectancy
+COK,Trend,0.1638,Life expectancy
+COL,Trend,0.1815,Life expectancy
+COM,Trend,0.18,Life expectancy
+CPV,Trend,0.4391,Life expectancy
+CRI,Trend,0.4616,Life expectancy
+CUB,Trend,0.9024,Life expectancy
+CUW,Trend,1.075,Life expectancy
+CYM,Trend,1.133,Life expectancy
+CYP,Trend,0.4348,Life expectancy
+CZE,Trend,0.228,Life expectancy
+DEU,Trend,0.5612,Life expectancy
+DJI,Trend,0.9835,Life expectancy
+DMA,Trend,1.013,Life expectancy
+DNK,Trend,0.6581,Life expectancy
+DOM,Trend,0.4587,Life expectancy
+DZA,Trend,1.691,Life expectancy
+ECU,Trend,1.073,Life expectancy
+EGY,Trend,1.382,Life expectancy
+ERI,Trend,1.992,Life expectancy
+ESH,Trend,2.818,Life expectancy
+ESP,Trend,0.1852,Life expectancy
+EST,Trend,1.454,Life expectancy
+ETH,Trend,0.8409,Life expectancy
+FIN,Trend,0.1158,Life expectancy
+FJI,Trend,0.5075,Life expectancy
+FLK,Trend,5.121,Life expectancy
+FRA,Trend,0.3741,Life expectancy
+FRO,Trend,0.1163,Life expectancy
+FSM,Trend,0.1384,Life expectancy
+GAB,Trend,0.7561,Life expectancy
+GBR,Trend,0.4213,Life expectancy
+GEO,Trend,1.5,Life expectancy
+GGY,Trend,0.6628,Life expectancy
+GHA,Trend,0.1282,Life expectancy
+GIB,Trend,0.7369,Life expectancy
+GIN,Trend,0.7118,Life expectancy
+GLP,Trend,0.5061,Life expectancy
+GMB,Trend,1.01,Life expectancy
+GNB,Trend,1.191,Life expectancy
+GNQ,Trend,1.014,Life expectancy
+GRC,Trend,0.3991,Life expectancy
+GRD,Trend,0.9456,Life expectancy
+GRL,Trend,0.305,Life expectancy
+GTM,Trend,1.648,Life expectancy
+GUF,Trend,0.5552,Life expectancy
+GUM,Trend,0.7268,Life expectancy
+GUY,Trend,0.6053,Life expectancy
+HKG,Trend,0.1164,Life expectancy
+HND,Trend,0.4029,Life expectancy
+HRV,Trend,0.2109,Life expectancy
+HTI,Trend,2.635,Life expectancy
+HUN,Trend,0.4591,Life expectancy
+IDN,Trend,0.6193,Life expectancy
+IMN,Trend,1.063,Life expectancy
+IND,Trend,0.09714,Life expectancy
+IRL,Trend,0.1083,Life expectancy
+IRN,Trend,1.495,Life expectancy
+IRQ,Trend,0.3808,Life expectancy
+ISL,Trend,0.3907,Life expectancy
+ISR,Trend,0.7547,Life expectancy
+ITA,Trend,0.5517,Life expectancy
+JAM,Trend,0.4047,Life expectancy
+JEY,Trend,1.374,Life expectancy
+JOR,Trend,0.3628,Life expectancy
+JPN,Trend,0.5325,Life expectancy
+KAZ,Trend,3.681,Life expectancy
+KEN,Trend,2.024,Life expectancy
+KGZ,Trend,1.358,Life expectancy
+KHM,Trend,1.182,Life expectancy
+KIR,Trend,1.762,Life expectancy
+KNA,Trend,1.66,Life expectancy
+KOR,Trend,1.034,Life expectancy
+KWT,Trend,0.792,Life expectancy
+LAO,Trend,0.6041,Life expectancy
+LBN,Trend,3.322,Life expectancy
+LBR,Trend,2.263,Life expectancy
+LBY,Trend,1.27,Life expectancy
+LCA,Trend,1.008,Life expectancy
+LIE,Trend,0.4192,Life expectancy
+LKA,Trend,4.617,Life expectancy
+LSO,Trend,9.494,Life expectancy
+LTU,Trend,1.669,Life expectancy
+LUX,Trend,0.3764,Life expectancy
+LVA,Trend,1.38,Life expectancy
+MAC,Trend,0.4321,Life expectancy
+MAF,Trend,0.3493,Life expectancy
+MAR,Trend,0.5609,Life expectancy
+MCO,Trend,0.6583,Life expectancy
+MDA,Trend,0.3497,Life expectancy
+MDG,Trend,1.748,Life expectancy
+MDV,Trend,2.221,Life expectancy
+MEX,Trend,1.268,Life expectancy
+MHL,Trend,0.1568,Life expectancy
+MKD,Trend,0.3695,Life expectancy
+MLI,Trend,0.6842,Life expectancy
+MLT,Trend,0.3807,Life expectancy
+MMR,Trend,0.5399,Life expectancy
+MNE,Trend,0.5253,Life expectancy
+MNG,Trend,0.5951,Life expectancy
+MNP,Trend,2.448,Life expectancy
+MOZ,Trend,1.117,Life expectancy
+MRT,Trend,1.217,Life expectancy
+MSR,Trend,0.5704,Life expectancy
+MTQ,Trend,1.011,Life expectancy
+MUS,Trend,0.3932,Life expectancy
+MWI,Trend,3.064,Life expectancy
+MYS,Trend,1.033,Life expectancy
+MYT,Trend,2.607,Life expectancy
+NAM,Trend,5.629,Life expectancy
+NCL,Trend,0.6695,Life expectancy
+NER,Trend,1.244,Life expectancy
+NGA,Trend,0.1267,Life expectancy
+NIC,Trend,1.658,Life expectancy
+NIU,Trend,1.285,Life expectancy
+NLD,Trend,0.1267,Life expectancy
+NOR,Trend,0.1587,Life expectancy
+NPL,Trend,2.474,Life expectancy
+NRU,Trend,0.7179,Life expectancy
+NZL,Trend,0.5871,Life expectancy
+OMN,Trend,0.6565,Life expectancy
+PAK,Trend,0.1492,Life expectancy
+PAN,Trend,0.04599,Life expectancy
+PER,Trend,0.4202,Life expectancy
+PHL,Trend,0.6961,Life expectancy
+PLW,Trend,0.3366,Life expectancy
+PNG,Trend,0.5728,Life expectancy
+POL,Trend,0.2427,Life expectancy
+PRI,Trend,0.6981,Life expectancy
+PRK,Trend,2.983,Life expectancy
+PRT,Trend,0.2322,Life expectancy
+PRY,Trend,0.4879,Life expectancy
+PSE,Trend,0.4475,Life expectancy
+PYF,Trend,1.187,Life expectancy
+QAT,Trend,1.133,Life expectancy
+REU,Trend,0.3421,Life expectancy
+ROU,Trend,0.6323,Life expectancy
+RUS,Trend,3.136,Life expectancy
+RWA,Trend,1.695,Life expectancy
+SAU,Trend,0.5102,Life expectancy
+SDN,Trend,0.1877,Life expectancy
+SEN,Trend,0.1674,Life expectancy
+SGP,Trend,0.6436,Life expectancy
+SHN,Trend,1.514,Life expectancy
+SLB,Trend,0.1288,Life expectancy
+SLE,Trend,2.896,Life expectancy
+SLV,Trend,2.801,Life expectancy
+SMR,Trend,0.09354,Life expectancy
+SOM,Trend,3.794,Life expectancy
+SPM,Trend,0.9055,Life expectancy
+SRB,Trend,0.8614,Life expectancy
+SSD,Trend,12.28,Life expectancy
+STP,Trend,1.385,Life expectancy
+SUR,Trend,0.2888,Life expectancy
+SVK,Trend,0.5569,Life expectancy
+SVN,Trend,0.2456,Life expectancy
+SWE,Trend,0.2489,Life expectancy
+SWZ,Trend,11.05,Life expectancy
+SXM,Trend,0.2257,Life expectancy
+SYC,Trend,0.7593,Life expectancy
+SYR,Trend,7.489,Life expectancy
+TCA,Trend,1.336,Life expectancy
+TCD,Trend,0.3915,Life expectancy
+TGO,Trend,1.589,Life expectancy
+THA,Trend,0.3848,Life expectancy
+TJK,Trend,0.1565,Life expectancy
+TKL,Trend,0.4189,Life expectancy
+TKM,Trend,0.3734,Life expectancy
+TLS,Trend,4.946,Life expectancy
+TON,Trend,0.21,Life expectancy
+TTO,Trend,0.437,Life expectancy
+TUN,Trend,1.386,Life expectancy
+TUR,Trend,0.6144,Life expectancy
+TUV,Trend,0.1645,Life expectancy
+TWN,Trend,0.2661,Life expectancy
+TZA,Trend,1.678,Life expectancy
+UGA,Trend,1.554,Life expectancy
+UKR,Trend,3.742,Life expectancy
+URY,Trend,0.5793,Life expectancy
+USA,Trend,0.5371,Life expectancy
+UZB,Trend,0.6797,Life expectancy
+VAT,Trend,0.2177,Life expectancy
+VCT,Trend,0.385,Life expectancy
+VEN,Trend,0.8747,Life expectancy
+VGB,Trend,1.029,Life expectancy
+VIR,Trend,0.4777,Life expectancy
+VNM,Trend,1.288,Life expectancy
+VUT,Trend,0.7023,Life expectancy
+WLF,Trend,2.818,Life expectancy
+WSM,Trend,0.8205,Life expectancy
+YEM,Trend,2.663,Life expectancy
+ZAF,Trend,7.429,Life expectancy
+ZMB,Trend,4.552,Life expectancy
+ZWE,Trend,11.41,Life expectancy
+ABW,Gradient boosting,0.234,Life expectancy
+AFG,Gradient boosting,0.5614,Life expectancy
+AGO,Gradient boosting,0.335,Life expectancy
+AIA,Gradient boosting,0.459,Life expectancy
+ALB,Gradient boosting,1.157,Life expectancy
+AND,Gradient boosting,1.031,Life expectancy
+ARE,Gradient boosting,0.8493,Life expectancy
+ARG,Gradient boosting,0.4264,Life expectancy
+ARM,Gradient boosting,0.332,Life expectancy
+ASM,Gradient boosting,0.5885,Life expectancy
+ATG,Gradient boosting,0.7724,Life expectancy
+AUS,Gradient boosting,0.4319,Life expectancy
+AUT,Gradient boosting,0.1622,Life expectancy
+AZE,Gradient boosting,0.2576,Life expectancy
+BDI,Gradient boosting,0.2444,Life expectancy
+BEL,Gradient boosting,0.227,Life expectancy
+BEN,Gradient boosting,0.1213,Life expectancy
+BES,Gradient boosting,0.6561,Life expectancy
+BFA,Gradient boosting,0.1189,Life expectancy
+BGD,Gradient boosting,0.7366,Life expectancy
+BGR,Gradient boosting,0.4621,Life expectancy
+BHR,Gradient boosting,0.4061,Life expectancy
+BHS,Gradient boosting,0.8187,Life expectancy
+BIH,Gradient boosting,0.7556,Life expectancy
+BLM,Gradient boosting,0.2357,Life expectancy
+BLR,Gradient boosting,1.951,Life expectancy
+BLZ,Gradient boosting,0.0475,Life expectancy
+BMU,Gradient boosting,0.08014,Life expectancy
+BOL,Gradient boosting,0.3136,Life expectancy
+BRA,Gradient boosting,0.1031,Life expectancy
+BRB,Gradient boosting,0.4863,Life expectancy
+BRN,Gradient boosting,0.9343,Life expectancy
+BTN,Gradient boosting,0.4472,Life expectancy
+BWA,Gradient boosting,1.839,Life expectancy
+CAF,Gradient boosting,12.94,Life expectancy
+CAN,Gradient boosting,0.5888,Life expectancy
+CHE,Gradient boosting,0.137,Life expectancy
+CHL,Gradient boosting,0.1259,Life expectancy
+CHN,Gradient boosting,0.08616,Life expectancy
+CIV,Gradient boosting,0.6994,Life expectancy
+CMR,Gradient boosting,1.167,Life expectancy
+COD,Gradient boosting,0.5195,Life expectancy
+COG,Gradient boosting,0.1968,Life expectancy
+COK,Gradient boosting,0.1323,Life expectancy
+COL,Gradient boosting,0.1684,Life expectancy
+COM,Gradient boosting,0.3201,Life expectancy
+CPV,Gradient boosting,0.5856,Life expectancy
+CRI,Gradient boosting,0.4912,Life expectancy
+CUB,Gradient boosting,0.9113,Life expectancy
+CUW,Gradient boosting,0.5823,Life expectancy
+CYM,Gradient boosting,0.9535,Life expectancy
+CYP,Gradient boosting,0.5697,Life expectancy
+CZE,Gradient boosting,0.1355,Life expectancy
+DEU,Gradient boosting,0.3553,Life expectancy
+DJI,Gradient boosting,0.2409,Life expectancy
+DMA,Gradient boosting,1.212,Life expectancy
+DNK,Gradient boosting,0.3324,Life expectancy
+DOM,Gradient boosting,0.4126,Life expectancy
+DZA,Gradient boosting,0.154,Life expectancy
+ECU,Gradient boosting,0.2218,Life expectancy
+EGY,Gradient boosting,0.2487,Life expectancy
+ERI,Gradient boosting,0.6808,Life expectancy
+ESH,Gradient boosting,0.04113,Life expectancy
+ESP,Gradient boosting,0.3551,Life expectancy
+EST,Gradient boosting,0.5441,Life expectancy
+ETH,Gradient boosting,0.4261,Life expectancy
+FIN,Gradient boosting,0.1738,Life expectancy
+FJI,Gradient boosting,0.3357,Life expectancy
+FLK,Gradient boosting,0.9107,Life expectancy
+FRA,Gradient boosting,0.2178,Life expectancy
+FRO,Gradient boosting,0.2693,Life expectancy
+FSM,Gradient boosting,0.2513,Life expectancy
+GAB,Gradient boosting,0.04353,Life expectancy
+GBR,Gradient boosting,0.5622,Life expectancy
+GEO,Gradient boosting,1.485,Life expectancy
+GGY,Gradient boosting,0.6909,Life expectancy
+GHA,Gradient boosting,0.4266,Life expectancy
+GIB,Gradient boosting,0.4223,Life expectancy
+GIN,Gradient boosting,0.1643,Life expectancy
+GLP,Gradient boosting,0.3126,Life expectancy
+GMB,Gradient boosting,1.208,Life expectancy
+GNB,Gradient boosting,0.527,Life expectancy
+GNQ,Gradient boosting,0.2861,Life expectancy
+GRC,Gradient boosting,0.6548,Life expectancy
+GRD,Gradient boosting,0.6375,Life expectancy
+GRL,Gradient boosting,0.8283,Life expectancy
+GTM,Gradient boosting,0.3685,Life expectancy
+GUF,Gradient boosting,0.4219,Life expectancy
+GUM,Gradient boosting,0.8509,Life expectancy
+GUY,Gradient boosting,0.1967,Life expectancy
+HKG,Gradient boosting,0.232,Life expectancy
+HND,Gradient boosting,0.4563,Life expectancy
+HRV,Gradient boosting,0.3163,Life expectancy
+HTI,Gradient boosting,2.357,Life expectancy
+HUN,Gradient boosting,0.3568,Life expectancy
+IDN,Gradient boosting,0.1828,Life expectancy
+IMN,Gradient boosting,0.6102,Life expectancy
+IND,Gradient boosting,0.2484,Life expectancy
+IRL,Gradient boosting,0.1526,Life expectancy
+IRN,Gradient boosting,0.2473,Life expectancy
+IRQ,Gradient boosting,0.6867,Life expectancy
+ISL,Gradient boosting,0.4835,Life expectancy
+ISR,Gradient boosting,0.8924,Life expectancy
+ITA,Gradient boosting,0.2412,Life expectancy
+JAM,Gradient boosting,0.6182,Life expectancy
+JEY,Gradient boosting,1.045,Life expectancy
+JOR,Gradient boosting,0.4095,Life expectancy
+JPN,Gradient boosting,0.6516,Life expectancy
+KAZ,Gradient boosting,1.831,Life expectancy
+KEN,Gradient boosting,0.4546,Life expectancy
+KGZ,Gradient boosting,0.3583,Life expectancy
+KHM,Gradient boosting,0.3105,Life expectancy
+KIR,Gradient boosting,0.2324,Life expectancy
+KNA,Gradient boosting,0.7439,Life expectancy
+KOR,Gradient boosting,0.09198,Life expectancy
+KWT,Gradient boosting,0.5664,Life expectancy
+LAO,Gradient boosting,0.2409,Life expectancy
+LBN,Gradient boosting,0.5769,Life expectancy
+LBR,Gradient boosting,1.28,Life expectancy
+LBY,Gradient boosting,0.9355,Life expectancy
+LCA,Gradient boosting,1.22,Life expectancy
+LIE,Gradient boosting,0.3246,Life expectancy
+LKA,Gradient boosting,3.447,Life expectancy
+LSO,Gradient boosting,1.197,Life expectancy
+LTU,Gradient boosting,0.8004,Life expectancy
+LUX,Gradient boosting,0.241,Life expectancy
+LVA,Gradient boosting,0.2205,Life expectancy
+MAC,Gradient boosting,0.1836,Life expectancy
+MAF,Gradient boosting,0.3296,Life expectancy
+MAR,Gradient boosting,0.6251,Life expectancy
+MCO,Gradient boosting,0.2289,Life expectancy
+MDA,Gradient boosting,0.7912,Life expectancy
+MDG,Gradient boosting,0.7215,Life expectancy
+MDV,Gradient boosting,0.3139,Life expectancy
+MEX,Gradient boosting,0.3955,Life expectancy
+MHL,Gradient boosting,0.1206,Life expectancy
+MKD,Gradient boosting,0.3038,Life expectancy
+MLI,Gradient boosting,0.06078,Life expectancy
+MLT,Gradient boosting,0.4836,Life expectancy
+MMR,Gradient boosting,0.2473,Life expectancy
+MNE,Gradient boosting,0.3846,Life expectancy
+MNG,Gradient boosting,1.029,Life expectancy
+MNP,Gradient boosting,1.431,Life expectancy
+MOZ,Gradient boosting,1.203,Life expectancy
+MRT,Gradient boosting,0.2157,Life expectancy
+MSR,Gradient boosting,0.5398,Life expectancy
+MTQ,Gradient boosting,0.8703,Life expectancy
+MUS,Gradient boosting,0.4716,Life expectancy
+MWI,Gradient boosting,0.3873,Life expectancy
+MYS,Gradient boosting,0.8239,Life expectancy
+MYT,Gradient boosting,2.181,Life expectancy
+NAM,Gradient boosting,1.576,Life expectancy
+NCL,Gradient boosting,0.2265,Life expectancy
+NER,Gradient boosting,0.5415,Life expectancy
+NGA,Gradient boosting,0.8116,Life expectancy
+NIC,Gradient boosting,0.5131,Life expectancy
+NIU,Gradient boosting,0.1214,Life expectancy
+NLD,Gradient boosting,0.537,Life expectancy
+NOR,Gradient boosting,0.1003,Life expectancy
+NPL,Gradient boosting,0.411,Life expectancy
+NRU,Gradient boosting,0.07338,Life expectancy
+NZL,Gradient boosting,0.4012,Life expectancy
+OMN,Gradient boosting,0.8062,Life expectancy
+PAK,Gradient boosting,0.2907,Life expectancy
+PAN,Gradient boosting,0.1023,Life expectancy
+PER,Gradient boosting,1.448,Life expectancy
+PHL,Gradient boosting,0.2039,Life expectancy
+PLW,Gradient boosting,0.8926,Life expectancy
+PNG,Gradient boosting,0.1736,Life expectancy
+POL,Gradient boosting,0.2284,Life expectancy
+PRI,Gradient boosting,0.5296,Life expectancy
+PRK,Gradient boosting,0.7902,Life expectancy
+PRT,Gradient boosting,0.1182,Life expectancy
+PRY,Gradient boosting,0.266,Life expectancy
+PSE,Gradient boosting,1.153,Life expectancy
+PYF,Gradient boosting,0.1065,Life expectancy
+QAT,Gradient boosting,1.06,Life expectancy
+REU,Gradient boosting,0.1687,Life expectancy
+ROU,Gradient boosting,0.1757,Life expectancy
+RUS,Gradient boosting,0.4686,Life expectancy
+RWA,Gradient boosting,0.5142,Life expectancy
+SAU,Gradient boosting,0.742,Life expectancy
+SDN,Gradient boosting,1.906,Life expectancy
+SEN,Gradient boosting,0.2163,Life expectancy
+SGP,Gradient boosting,0.2003,Life expectancy
+SHN,Gradient boosting,1.237,Life expectancy
+SLB,Gradient boosting,0.2969,Life expectancy
+SLE,Gradient boosting,1.24,Life expectancy
+SLV,Gradient boosting,0.4849,Life expectancy
+SMR,Gradient boosting,0.2285,Life expectancy
+SOM,Gradient boosting,3.921,Life expectancy
+SPM,Gradient boosting,0.8511,Life expectancy
+SRB,Gradient boosting,0.2689,Life expectancy
+SSD,Gradient boosting,9.64,Life expectancy
+STP,Gradient boosting,1.017,Life expectancy
+SUR,Gradient boosting,0.6945,Life expectancy
+SVK,Gradient boosting,0.201,Life expectancy
+SVN,Gradient boosting,0.2784,Life expectancy
+SWE,Gradient boosting,0.3546,Life expectancy
+SWZ,Gradient boosting,0.5779,Life expectancy
+SXM,Gradient boosting,0.3805,Life expectancy
+SYC,Gradient boosting,1.004,Life expectancy
+SYR,Gradient boosting,6.977,Life expectancy
+TCA,Gradient boosting,0.7956,Life expectancy
+TCD,Gradient boosting,0.2416,Life expectancy
+TGO,Gradient boosting,0.5888,Life expectancy
+THA,Gradient boosting,0.08163,Life expectancy
+TJK,Gradient boosting,0.1276,Life expectancy
+TKL,Gradient boosting,0.07215,Life expectancy
+TKM,Gradient boosting,0.87,Life expectancy
+TLS,Gradient boosting,0.2158,Life expectancy
+TON,Gradient boosting,0.3723,Life expectancy
+TTO,Gradient boosting,0.3667,Life expectancy
+TUN,Gradient boosting,0.4205,Life expectancy
+TUR,Gradient boosting,0.3813,Life expectancy
+TUV,Gradient boosting,0.4038,Life expectancy
+TWN,Gradient boosting,0.5178,Life expectancy
+TZA,Gradient boosting,0.3912,Life expectancy
+UGA,Gradient boosting,0.3512,Life expectancy
+UKR,Gradient boosting,1.832,Life expectancy
+URY,Gradient boosting,1.001,Life expectancy
+USA,Gradient boosting,1.009,Life expectancy
+UZB,Gradient boosting,0.1691,Life expectancy
+VAT,Gradient boosting,0.2001,Life expectancy
+VCT,Gradient boosting,0.5429,Life expectancy
+VEN,Gradient boosting,1.053,Life expectancy
+VGB,Gradient boosting,0.8034,Life expectancy
+VIR,Gradient boosting,0.165,Life expectancy
+VNM,Gradient boosting,0.5766,Life expectancy
+VUT,Gradient boosting,0.1528,Life expectancy
+WLF,Gradient boosting,0.5143,Life expectancy
+WSM,Gradient boosting,1.198,Life expectancy
+YEM,Gradient boosting,1.139,Life expectancy
+ZAF,Gradient boosting,1.038,Life expectancy
+ZMB,Gradient boosting,0.6871,Life expectancy
+ZWE,Gradient boosting,3.82,Life expectancy
+AFG,Last value,1.778,Child mortality (under 5)
+AGO,Last value,2.509,Child mortality (under 5)
+ALB,Last value,0.409,Child mortality (under 5)
+ARE,Last value,0.132,Child mortality (under 5)
+ARG,Last value,0.282,Child mortality (under 5)
+ARM,Last value,0.443,Child mortality (under 5)
+ATG,Last value,0.107,Child mortality (under 5)
+AUS,Last value,0.092,Child mortality (under 5)
+AUT,Last value,0.059,Child mortality (under 5)
+BDI,Last value,2.548,Child mortality (under 5)
+BEL,Last value,0.044,Child mortality (under 5)
+BEN,Last value,1.243,Child mortality (under 5)
+BFA,Last value,2.309,Child mortality (under 5)
+BGD,Last value,1.125,Child mortality (under 5)
+BGR,Last value,0.249,Child mortality (under 5)
+BHR,Last value,0.108,Child mortality (under 5)
+BHS,Last value,0.219,Child mortality (under 5)
+BLR,Last value,0.183,Child mortality (under 5)
+BLZ,Last value,0.325,Child mortality (under 5)
+BOL,Last value,1.112,Child mortality (under 5)
+BRA,Last value,0.299,Child mortality (under 5)
+BRB,Last value,0.13,Child mortality (under 5)
+BRN,Last value,0.073,Child mortality (under 5)
+BTN,Last value,1.254,Child mortality (under 5)
+BWA,Last value,1.205,Child mortality (under 5)
+CAF,Last value,34.04,Child mortality (under 5)
+CAN,Last value,0.04,Child mortality (under 5)
+CHE,Last value,0.031,Child mortality (under 5)
+CHL,Last value,0.084,Child mortality (under 5)
+CHN,Last value,0.565,Child mortality (under 5)
+CIV,Last value,1.739,Child mortality (under 5)
+CMR,Last value,2.216,Child mortality (under 5)
+COD,Last value,1.088,Child mortality (under 5)
+COG,Last value,1.092,Child mortality (under 5)
+COK,Last value,0.055,Child mortality (under 5)
+COL,Last value,0.301,Child mortality (under 5)
+COM,Last value,0.754,Child mortality (under 5)
+CPV,Last value,0.728,Child mortality (under 5)
+CRI,Last value,0.129,Child mortality (under 5)
+CUB,Last value,0.022,Child mortality (under 5)
+CYP,Last value,0.074,Child mortality (under 5)
+CZE,Last value,0.032,Child mortality (under 5)
+DEU,Last value,0.036,Child mortality (under 5)
+DJI,Last value,1.139,Child mortality (under 5)
+DMA,Last value,0.464,Child mortality (under 5)
+DNK,Last value,0.018,Child mortality (under 5)
+DOM,Last value,0.01,Child mortality (under 5)
+DZA,Last value,0.363,Child mortality (under 5)
+ECU,Last value,0.404,Child mortality (under 5)
+EGY,Last value,0.444,Child mortality (under 5)
+ERI,Last value,0.985,Child mortality (under 5)
+ESP,Last value,0.058,Child mortality (under 5)
+EST,Last value,0.161,Child mortality (under 5)
+ETH,Last value,2.025,Child mortality (under 5)
+FIN,Last value,0.06,Child mortality (under 5)
+FJI,Last value,0.154,Child mortality (under 5)
+FRA,Last value,0.013,Child mortality (under 5)
+FSM,Last value,0.451,Child mortality (under 5)
+GAB,Last value,1.019,Child mortality (under 5)
+GBR,Last value,0.078,Child mortality (under 5)
+GEO,Last value,0.428,Child mortality (under 5)
+GHA,Last value,1.543,Child mortality (under 5)
+GIN,Last value,1.036,Child mortality (under 5)
+GMB,Last value,1.529,Child mortality (under 5)
+GNB,Last value,2.546,Child mortality (under 5)
+GRC,Last value,0.016,Child mortality (under 5)
+GRD,Last value,0.183,Child mortality (under 5)
+GTM,Last value,0.704,Child mortality (under 5)
+GUY,Last value,0.459,Child mortality (under 5)
+HND,Last value,0.457,Child mortality (under 5)
+HRV,Last value,0.068,Child mortality (under 5)
+HTI,Last value,1.58,Child mortality (under 5)
+HUN,Last value,0.108,Child mortality (under 5)
+IDN,Last value,0.719,Child mortality (under 5)
+IND,Last value,1.556,Child mortality (under 5)
+IRL,Last value,0.054,Child mortality (under 5)
+IRN,Last value,0.439,Child mortality (under 5)
+IRQ,Last value,0.567,Child mortality (under 5)
+ISL,Last value,0.007,Child mortality (under 5)
+ISR,Last value,0.069,Child mortality (under 5)
+ITA,Last value,0.055,Child mortality (under 5)
+JAM,Last value,0.028,Child mortality (under 5)
+JOR,Last value,0.269,Child mortality (under 5)
+JPN,Last value,0.053,Child mortality (under 5)
+KAZ,Last value,0.886,Child mortality (under 5)
+KEN,Last value,0.754,Child mortality (under 5)
+KGZ,Last value,0.84,Child mortality (under 5)
+KHM,Last value,1.529,Child mortality (under 5)
+KIR,Last value,0.077,Child mortality (under 5)
+KNA,Last value,0.042,Child mortality (under 5)
+KOR,Last value,0.073,Child mortality (under 5)
+KWT,Last value,0.153,Child mortality (under 5)
+LAO,Last value,1.546,Child mortality (under 5)
+LBN,Last value,0.047,Child mortality (under 5)
+LBR,Last value,1.403,Child mortality (under 5)
+LBY,Last value,0.386,Child mortality (under 5)
+LCA,Last value,0.016,Child mortality (under 5)
+LKA,Last value,1.24,Child mortality (under 5)
+LSO,Last value,2.231,Child mortality (under 5)
+LTU,Last value,0.174,Child mortality (under 5)
+LUX,Last value,0.033,Child mortality (under 5)
+LVA,Last value,0.273,Child mortality (under 5)
+MAR,Last value,0.851,Child mortality (under 5)
+MDA,Last value,0.133,Child mortality (under 5)
+MDG,Last value,0.607,Child mortality (under 5)
+MDV,Last value,0.452,Child mortality (under 5)
+MEX,Last value,0.263,Child mortality (under 5)
+MHL,Last value,0.407,Child mortality (under 5)
+MLI,Last value,2.655,Child mortality (under 5)
+MLT,Last value,0.032,Child mortality (under 5)
+MMR,Last value,1.301,Child mortality (under 5)
+MNG,Last value,0.824,Child mortality (under 5)
+MOZ,Last value,1.873,Child mortality (under 5)
+MRT,Last value,0.888,Child mortality (under 5)
+MSR,Last value,0.165,Child mortality (under 5)
+MUS,Last value,0.025,Child mortality (under 5)
+MWI,Last value,2.378,Child mortality (under 5)
+MYS,Last value,0.007,Child mortality (under 5)
+NAM,Last value,0.302,Child mortality (under 5)
+NER,Last value,1.334,Child mortality (under 5)
+NGA,Last value,0.947,Child mortality (under 5)
+NIC,Last value,0.641,Child mortality (under 5)
+NIU,Last value,0.468,Child mortality (under 5)
+NLD,Last value,0.046,Child mortality (under 5)
+NOR,Last value,0.062,Child mortality (under 5)
+NPL,Last value,1.106,Child mortality (under 5)
+NZL,Last value,0.06,Child mortality (under 5)
+OMN,Last value,0.07,Child mortality (under 5)
+PAK,Last value,1.244,Child mortality (under 5)
+PAN,Last value,0.193,Child mortality (under 5)
+PER,Last value,0.404,Child mortality (under 5)
+PHL,Last value,0.182,Child mortality (under 5)
+PLW,Last value,0.148,Child mortality (under 5)
+PNG,Last value,0.723,Child mortality (under 5)
+POL,Last value,0.124,Child mortality (under 5)
+PRK,Last value,0.745,Child mortality (under 5)
+PRT,Last value,0.028,Child mortality (under 5)
+PRY,Last value,0.414,Child mortality (under 5)
+PSE,Last value,0.376,Child mortality (under 5)
+QAT,Last value,0.14,Child mortality (under 5)
+ROU,Last value,0.344,Child mortality (under 5)
+RUS,Last value,0.231,Child mortality (under 5)
+RWA,Last value,1.906,Child mortality (under 5)
+SAU,Last value,0.347,Child mortality (under 5)
+SDN,Last value,1.096,Child mortality (under 5)
+SEN,Last value,1.249,Child mortality (under 5)
+SGP,Last value,0.012,Child mortality (under 5)
+SLB,Last value,0.243,Child mortality (under 5)
+SLE,Last value,3.291,Child mortality (under 5)
+SLV,Last value,0.433,Child mortality (under 5)
+SSD,Last value,6.197,Child mortality (under 5)
+STP,Last value,1.423,Child mortality (under 5)
+SVK,Last value,0.08,Child mortality (under 5)
+SVN,Last value,0.069,Child mortality (under 5)
+SWE,Last value,0.023,Child mortality (under 5)
+SWZ,Last value,3.245,Child mortality (under 5)
+SYC,Last value,0.051,Child mortality (under 5)
+SYR,Last value,1.183,Child mortality (under 5)
+TCA,Last value,0.118,Child mortality (under 5)
+TCD,Last value,2.013,Child mortality (under 5)
+TGO,Last value,1.418,Child mortality (under 5)
+THA,Last value,0.255,Child mortality (under 5)
+TJK,Last value,0.614,Child mortality (under 5)
+TKM,Last value,0.162,Child mortality (under 5)
+TON,Last value,0.142,Child mortality (under 5)
+TTO,Last value,0.235,Child mortality (under 5)
+TUN,Last value,0.092,Child mortality (under 5)
+TUR,Last value,0.493,Child mortality (under 5)
+TUV,Last value,0.608,Child mortality (under 5)
+TZA,Last value,1.609,Child mortality (under 5)
+UGA,Last value,2.038,Child mortality (under 5)
+UKR,Last value,0.247,Child mortality (under 5)
+URY,Last value,0.223,Child mortality (under 5)
+USA,Last value,0.067,Child mortality (under 5)
+UZB,Last value,1.121,Child mortality (under 5)
+VCT,Last value,0.416,Child mortality (under 5)
+VEN,Last value,0.333,Child mortality (under 5)
+VGB,Last value,0.036,Child mortality (under 5)
+VNM,Last value,0.17,Child mortality (under 5)
+VUT,Last value,0.283,Child mortality (under 5)
+WSM,Last value,0.672,Child mortality (under 5)
+YEM,Last value,0.789,Child mortality (under 5)
+ZAF,Last value,1.69,Child mortality (under 5)
+ZMB,Last value,1.594,Child mortality (under 5)
+ZWE,Last value,2.569,Child mortality (under 5)
+AFG,Trend,0.0568,Child mortality (under 5)
+AGO,Trend,1.331,Child mortality (under 5)
+ALB,Trend,0.07822,Child mortality (under 5)
+ARE,Trend,0.04869,Child mortality (under 5)
+ARG,Trend,0.03464,Child mortality (under 5)
+ARM,Trend,0.005628,Child mortality (under 5)
+ATG,Trend,0.09607,Child mortality (under 5)
+AUS,Trend,0.01563,Child mortality (under 5)
+AUT,Trend,0.03933,Child mortality (under 5)
+BDI,Trend,1.5,Child mortality (under 5)
+BEL,Trend,0.04936,Child mortality (under 5)
+BEN,Trend,0.04663,Child mortality (under 5)
+BFA,Trend,1.134,Child mortality (under 5)
+BGD,Trend,0.07101,Child mortality (under 5)
+BGR,Trend,0.1342,Child mortality (under 5)
+BHR,Trend,0.08574,Child mortality (under 5)
+BHS,Trend,0.1516,Child mortality (under 5)
+BLR,Trend,0.07774,Child mortality (under 5)
+BLZ,Trend,0.08743,Child mortality (under 5)
+BOL,Trend,0.2,Child mortality (under 5)
+BRA,Trend,0.1994,Child mortality (under 5)
+BRB,Trend,0.02522,Child mortality (under 5)
+BRN,Trend,0.2061,Child mortality (under 5)
+BTN,Trend,0.2253,Child mortality (under 5)
+BWA,Trend,1.459,Child mortality (under 5)
+CAF,Trend,33.47,Child mortality (under 5)
+CAN,Trend,0.03494,Child mortality (under 5)
+CHE,Trend,0.03656,Child mortality (under 5)
+CHL,Trend,0.1103,Child mortality (under 5)
+CHN,Trend,0.2309,Child mortality (under 5)
+CIV,Trend,1.013,Child mortality (under 5)
+CMR,Trend,1.61,Child mortality (under 5)
+COD,Trend,0.2671,Child mortality (under 5)
+COG,Trend,0.8635,Child mortality (under 5)
+COK,Trend,0.2085,Child mortality (under 5)
+COL,Trend,0.04507,Child mortality (under 5)
+COM,Trend,0.3281,Child mortality (under 5)
+CPV,Trend,0.1877,Child mortality (under 5)
+CRI,Trend,0.03083,Child mortality (under 5)
+CUB,Trend,0.1308,Child mortality (under 5)
+CYP,Trend,0.02627,Child mortality (under 5)
+CZE,Trend,0.0607,Child mortality (under 5)
+DEU,Trend,0.05341,Child mortality (under 5)
+DJI,Trend,0.3051,Child mortality (under 5)
+DMA,Trend,0.466,Child mortality (under 5)
+DNK,Trend,0.05099,Child mortality (under 5)
+DOM,Trend,0.5768,Child mortality (under 5)
+DZA,Trend,0.2811,Child mortality (under 5)
+ECU,Trend,0.09257,Child mortality (under 5)
+EGY,Trend,0.3989,Child mortality (under 5)
+ERI,Trend,0.4026,Child mortality (under 5)
+ESP,Trend,0.02759,Child mortality (under 5)
+EST,Trend,0.04717,Child mortality (under 5)
+ETH,Trend,0.3105,Child mortality (under 5)
+FIN,Trend,0.009618,Child mortality (under 5)
+FJI,Trend,0.2085,Child mortality (under 5)
+FRA,Trend,0.06991,Child mortality (under 5)
+FSM,Trend,0.07729,Child mortality (under 5)
+GAB,Trend,0.4267,Child mortality (under 5)
+GBR,Trend,0.01725,Child mortality (under 5)
+GEO,Trend,0.1351,Child mortality (under 5)
+GHA,Trend,0.4939,Child mortality (under 5)
+GIN,Trend,0.8285,Child mortality (under 5)
+GMB,Trend,0.1184,Child mortality (under 5)
+GNB,Trend,1.013,Child mortality (under 5)
+GRC,Trend,0.1158,Child mortality (under 5)
+GRD,Trend,0.431,Child mortality (under 5)
+GTM,Trend,0.04189,Child mortality (under 5)
+GUY,Trend,0.03125,Child mortality (under 5)
+HND,Trend,0.08306,Child mortality (under 5)
+HRV,Trend,0.06228,Child mortality (under 5)
+HTI,Trend,0.8036,Child mortality (under 5)
+HUN,Trend,0.03375,Child mortality (under 5)
+IDN,Trend,0.003832,Child mortality (under 5)
+IND,Trend,0.5357,Child mortality (under 5)
+IRL,Trend,0.02294,Child mortality (under 5)
+IRN,Trend,0.07001,Child mortality (under 5)
+IRQ,Trend,0.1119,Child mortality (under 5)
+ISL,Trend,0.05289,Child mortality (under 5)
+ISR,Trend,0.036,Child mortality (under 5)
+ITA,Trend,0.03957,Child mortality (under 5)
+JAM,Trend,0.2179,Child mortality (under 5)
+JOR,Trend,0.06402,Child mortality (under 5)
+JPN,Trend,0.00625,Child mortality (under 5)
+KAZ,Trend,0.5203,Child mortality (under 5)
+KEN,Trend,0.2781,Child mortality (under 5)
+KGZ,Trend,0.2888,Child mortality (under 5)
+KHM,Trend,0.7524,Child mortality (under 5)
+KIR,Trend,0.8389,Child mortality (under 5)
+KNA,Trend,0.3311,Child mortality (under 5)
+KOR,Trend,0.06494,Child mortality (under 5)
+KWT,Trend,0.04526,Child mortality (under 5)
+LAO,Trend,0.3557,Child mortality (under 5)
+LBN,Trend,0.3803,Child mortality (under 5)
+LBR,Trend,0.2076,Child mortality (under 5)
+LBY,Trend,0.05507,Child mortality (under 5)
+LCA,Trend,0.1412,Child mortality (under 5)
+LKA,Trend,0.861,Child mortality (under 5)
+LSO,Trend,2.447,Child mortality (under 5)
+LTU,Trend,0.05967,Child mortality (under 5)
+LUX,Trend,0.04157,Child mortality (under 5)
+LVA,Trend,0.1621,Child mortality (under 5)
+MAR,Trend,0.129,Child mortality (under 5)
+MDA,Trend,0.139,Child mortality (under 5)
+MDG,Trend,0.8717,Child mortality (under 5)
+MDV,Trend,0.05381,Child mortality (under 5)
+MEX,Trend,0.1648,Child mortality (under 5)
+MHL,Trend,0.08373,Child mortality (under 5)
+MLI,Trend,0.8843,Child mortality (under 5)
+MLT,Trend,0.08337,Child mortality (under 5)
+MMR,Trend,0.546,Child mortality (under 5)
+MNG,Trend,0.07352,Child mortality (under 5)
+MOZ,Trend,0.2138,Child mortality (under 5)
+MRT,Trend,0.04266,Child mortality (under 5)
+MSR,Trend,0.033,Child mortality (under 5)
+MUS,Trend,0.2384,Child mortality (under 5)
+MWI,Trend,0.8652,Child mortality (under 5)
+MYS,Trend,0.1765,Child mortality (under 5)
+NAM,Trend,0.1724,Child mortality (under 5)
+NER,Trend,0.8396,Child mortality (under 5)
+NGA,Trend,0.254,Child mortality (under 5)
+NIC,Trend,0.06062,Child mortality (under 5)
+NIU,Trend,0.8154,Child mortality (under 5)
+NLD,Trend,0.02445,Child mortality (under 5)
+NOR,Trend,0.008173,Child mortality (under 5)
+NPL,Trend,0.09375,Child mortality (under 5)
+NZL,Trend,0.04839,Child mortality (under 5)
+OMN,Trend,0.3408,Child mortality (under 5)
+PAK,Trend,0.2103,Child mortality (under 5)
+PAN,Trend,0.05448,Child mortality (under 5)
+PER,Trend,0.2181,Child mortality (under 5)
+PHL,Trend,0.3637,Child mortality (under 5)
+PLW,Trend,0.4224,Child mortality (under 5)
+PNG,Trend,0.2248,Child mortality (under 5)
+POL,Trend,0.0213,Child mortality (under 5)
+PRK,Trend,0.8554,Child mortality (under 5)
+PRT,Trend,0.09233,Child mortality (under 5)
+PRY,Trend,0.008551,Child mortality (under 5)
+PSE,Trend,0.08283,Child mortality (under 5)
+QAT,Trend,0.07298,Child mortality (under 5)
+ROU,Trend,0.1426,Child mortality (under 5)
+RUS,Trend,0.08388,Child mortality (under 5)
+RWA,Trend,1.099,Child mortality (under 5)
+SAU,Trend,0.04345,Child mortality (under 5)
+SDN,Trend,0.04916,Child mortality (under 5)
+SEN,Trend,0.1983,Child mortality (under 5)
+SGP,Trend,0.06652,Child mortality (under 5)
+SLB,Trend,0.06651,Child mortality (under 5)
+SLE,Trend,1.832,Child mortality (under 5)
+SLV,Trend,0.09871,Child mortality (under 5)
+SSD,Trend,7.094,Child mortality (under 5)
+STP,Trend,0.8728,Child mortality (under 5)
+SVK,Trend,0.05656,Child mortality (under 5)
+SVN,Trend,0.0242,Child mortality (under 5)
+SWE,Trend,0.03346,Child mortality (under 5)
+SWZ,Trend,3.679,Child mortality (under 5)
+SYC,Trend,0.2134,Child mortality (under 5)
+SYR,Trend,1.579,Child mortality (under 5)
+TCA,Trend,0.07393,Child mortality (under 5)
+TCD,Trend,0.7942,Child mortality (under 5)
+TGO,Trend,0.3773,Child mortality (under 5)
+THA,Trend,0.0905,Child mortality (under 5)
+TJK,Trend,0.1178,Child mortality (under 5)
+TKM,Trend,0.4805,Child mortality (under 5)
+TON,Trend,0.04216,Child mortality (under 5)
+TTO,Trend,0.0441,Child mortality (under 5)
+TUN,Trend,0.4101,Child mortality (under 5)
+TUR,Trend,0.06576,Child mortality (under 5)
+TUV,Trend,0.2487,Child mortality (under 5)
+TZA,Trend,0.515,Child mortality (under 5)
+UGA,Trend,0.7783,Child mortality (under 5)
+UKR,Trend,0.1151,Child mortality (under 5)
+URY,Trend,0.01892,Child mortality (under 5)
+USA,Trend,0.02577,Child mortality (under 5)
+UZB,Trend,0.5763,Child mortality (under 5)
+VCT,Trend,0.1621,Child mortality (under 5)
+VEN,Trend,0.6124,Child mortality (under 5)
+VGB,Trend,0.1946,Child mortality (under 5)
+VNM,Trend,0.3067,Child mortality (under 5)
+VUT,Trend,0.1002,Child mortality (under 5)
+WSM,Trend,0.3286,Child mortality (under 5)
+YEM,Trend,0.3273,Child mortality (under 5)
+ZAF,Trend,1.602,Child mortality (under 5)
+ZMB,Trend,0.7365,Child mortality (under 5)
+ZWE,Trend,2.43,Child mortality (under 5)
+AFG,Gradient boosting,0.2208,Child mortality (under 5)
+AGO,Gradient boosting,0.9162,Child mortality (under 5)
+ALB,Gradient boosting,0.03811,Child mortality (under 5)
+ARE,Gradient boosting,0.007281,Child mortality (under 5)
+ARG,Gradient boosting,0.08101,Child mortality (under 5)
+ARM,Gradient boosting,0.02739,Child mortality (under 5)
+ATG,Gradient boosting,0.06816,Child mortality (under 5)
+AUS,Gradient boosting,0.01252,Child mortality (under 5)
+AUT,Gradient boosting,0.007848,Child mortality (under 5)
+BDI,Gradient boosting,0.04431,Child mortality (under 5)
+BEL,Gradient boosting,0.01803,Child mortality (under 5)
+BEN,Gradient boosting,0.04622,Child mortality (under 5)
+BFA,Gradient boosting,0.3424,Child mortality (under 5)
+BGD,Gradient boosting,0.05409,Child mortality (under 5)
+BGR,Gradient boosting,0.1126,Child mortality (under 5)
+BHR,Gradient boosting,0.06931,Child mortality (under 5)
+BHS,Gradient boosting,0.2547,Child mortality (under 5)
+BLR,Gradient boosting,0.009336,Child mortality (under 5)
+BLZ,Gradient boosting,0.09932,Child mortality (under 5)
+BOL,Gradient boosting,0.04152,Child mortality (under 5)
+BRA,Gradient boosting,0.09871,Child mortality (under 5)
+BRB,Gradient boosting,0.04014,Child mortality (under 5)
+BRN,Gradient boosting,0.2135,Child mortality (under 5)
+BTN,Gradient boosting,0.02725,Child mortality (under 5)
+BWA,Gradient boosting,0.2173,Child mortality (under 5)
+CAF,Gradient boosting,8.304,Child mortality (under 5)
+CAN,Gradient boosting,0.06071,Child mortality (under 5)
+CHE,Gradient boosting,0.03121,Child mortality (under 5)
+CHL,Gradient boosting,0.03453,Child mortality (under 5)
+CHN,Gradient boosting,0.1231,Child mortality (under 5)
+CIV,Gradient boosting,0.06125,Child mortality (under 5)
+CMR,Gradient boosting,0.4246,Child mortality (under 5)
+COD,Gradient boosting,0.712,Child mortality (under 5)
+COG,Gradient boosting,0.4117,Child mortality (under 5)
+COK,Gradient boosting,0.2056,Child mortality (under 5)
+COL,Gradient boosting,0.04607,Child mortality (under 5)
+COM,Gradient boosting,0.046,Child mortality (under 5)
+CPV,Gradient boosting,0.2655,Child mortality (under 5)
+CRI,Gradient boosting,0.05134,Child mortality (under 5)
+CUB,Gradient boosting,0.0932,Child mortality (under 5)
+CYP,Gradient boosting,0.02586,Child mortality (under 5)
+CZE,Gradient boosting,0.0435,Child mortality (under 5)
+DEU,Gradient boosting,0.02193,Child mortality (under 5)
+DJI,Gradient boosting,0.09535,Child mortality (under 5)
+DMA,Gradient boosting,0.2726,Child mortality (under 5)
+DNK,Gradient boosting,0.03439,Child mortality (under 5)
+DOM,Gradient boosting,0.2195,Child mortality (under 5)
+DZA,Gradient boosting,0.1115,Child mortality (under 5)
+ECU,Gradient boosting,0.01533,Child mortality (under 5)
+EGY,Gradient boosting,0.07021,Child mortality (under 5)
+ERI,Gradient boosting,0.03903,Child mortality (under 5)
+ESP,Gradient boosting,0.02396,Child mortality (under 5)
+EST,Gradient boosting,0.01865,Child mortality (under 5)
+ETH,Gradient boosting,0.04572,Child mortality (under 5)
+FIN,Gradient boosting,0.01361,Child mortality (under 5)
+FJI,Gradient boosting,0.3636,Child mortality (under 5)
+FRA,Gradient boosting,0.04483,Child mortality (under 5)
+FSM,Gradient boosting,0.03534,Child mortality (under 5)
+GAB,Gradient boosting,0.1158,Child mortality (under 5)
+GBR,Gradient boosting,0.02076,Child mortality (under 5)
+GEO,Gradient boosting,0.02906,Child mortality (under 5)
+GHA,Gradient boosting,0.02386,Child mortality (under 5)
+GIN,Gradient boosting,0.2353,Child mortality (under 5)
+GMB,Gradient boosting,0.03998,Child mortality (under 5)
+GNB,Gradient boosting,0.1151,Child mortality (under 5)
+GRC,Gradient boosting,0.06402,Child mortality (under 5)
+GRD,Gradient boosting,0.1746,Child mortality (under 5)
+GTM,Gradient boosting,0.0484,Child mortality (under 5)
+GUY,Gradient boosting,0.02083,Child mortality (under 5)
+HND,Gradient boosting,0.01838,Child mortality (under 5)
+HRV,Gradient boosting,0.02219,Child mortality (under 5)
+HTI,Gradient boosting,0.6344,Child mortality (under 5)
+HUN,Gradient boosting,0.01743,Child mortality (under 5)
+IDN,Gradient boosting,0.04765,Child mortality (under 5)
+IND,Gradient boosting,0.08979,Child mortality (under 5)
+IRL,Gradient boosting,0.005432,Child mortality (under 5)
+IRN,Gradient boosting,0.04862,Child mortality (under 5)
+IRQ,Gradient boosting,0.02162,Child mortality (under 5)
+ISL,Gradient boosting,0.03867,Child mortality (under 5)
+ISR,Gradient boosting,0.01581,Child mortality (under 5)
+ITA,Gradient boosting,0.01094,Child mortality (under 5)
+JAM,Gradient boosting,0.1029,Child mortality (under 5)
+JOR,Gradient boosting,0.03301,Child mortality (under 5)
+JPN,Gradient boosting,0.01414,Child mortality (under 5)
+KAZ,Gradient boosting,0.2072,Child mortality (under 5)
+KEN,Gradient boosting,0.4008,Child mortality (under 5)
+KGZ,Gradient boosting,0.0482,Child mortality (under 5)
+KHM,Gradient boosting,0.1632,Child mortality (under 5)
+KIR,Gradient boosting,0.3667,Child mortality (under 5)
+KNA,Gradient boosting,0.08771,Child mortality (under 5)
+KOR,Gradient boosting,0.00866,Child mortality (under 5)
+KWT,Gradient boosting,0.04235,Child mortality (under 5)
+LAO,Gradient boosting,0.01466,Child mortality (under 5)
+LBN,Gradient boosting,0.1484,Child mortality (under 5)
+LBR,Gradient boosting,0.2144,Child mortality (under 5)
+LBY,Gradient boosting,0.09758,Child mortality (under 5)
+LCA,Gradient boosting,0.09096,Child mortality (under 5)
+LKA,Gradient boosting,0.491,Child mortality (under 5)
+LSO,Gradient boosting,0.9169,Child mortality (under 5)
+LTU,Gradient boosting,0.01619,Child mortality (under 5)
+LUX,Gradient boosting,0.00867,Child mortality (under 5)
+LVA,Gradient boosting,0.08171,Child mortality (under 5)
+MAR,Gradient boosting,0.06996,Child mortality (under 5)
+MDA,Gradient boosting,0.03531,Child mortality (under 5)
+MDG,Gradient boosting,0.2632,Child mortality (under 5)
+MDV,Gradient boosting,0.1307,Child mortality (under 5)
+MEX,Gradient boosting,0.07243,Child mortality (under 5)
+MHL,Gradient boosting,0.2103,Child mortality (under 5)
+MLI,Gradient boosting,0.3681,Child mortality (under 5)
+MLT,Gradient boosting,0.06673,Child mortality (under 5)
+MMR,Gradient boosting,0.03419,Child mortality (under 5)
+MNG,Gradient boosting,0.07281,Child mortality (under 5)
+MOZ,Gradient boosting,0.5147,Child mortality (under 5)
+MRT,Gradient boosting,0.06852,Child mortality (under 5)
+MSR,Gradient boosting,0.03698,Child mortality (under 5)
+MUS,Gradient boosting,0.1129,Child mortality (under 5)
+MWI,Gradient boosting,0.1993,Child mortality (under 5)
+MYS,Gradient boosting,0.09761,Child mortality (under 5)
+NAM,Gradient boosting,1.365,Child mortality (under 5)
+NER,Gradient boosting,0.6531,Child mortality (under 5)
+NGA,Gradient boosting,0.4134,Child mortality (under 5)
+NIC,Gradient boosting,0.08231,Child mortality (under 5)
+NIU,Gradient boosting,0.1097,Child mortality (under 5)
+NLD,Gradient boosting,0.01569,Child mortality (under 5)
+NOR,Gradient boosting,0.0114,Child mortality (under 5)
+NPL,Gradient boosting,0.06483,Child mortality (under 5)
+NZL,Gradient boosting,0.04044,Child mortality (under 5)
+OMN,Gradient boosting,0.04731,Child mortality (under 5)
+PAK,Gradient boosting,0.2399,Child mortality (under 5)
+PAN,Gradient boosting,0.1241,Child mortality (under 5)
+PER,Gradient boosting,0.03118,Child mortality (under 5)
+PHL,Gradient boosting,0.1708,Child mortality (under 5)
+PLW,Gradient boosting,0.3245,Child mortality (under 5)
+PNG,Gradient boosting,0.08204,Child mortality (under 5)
+POL,Gradient boosting,0.01905,Child mortality (under 5)
+PRK,Gradient boosting,0.1125,Child mortality (under 5)
+PRT,Gradient boosting,0.02612,Child mortality (under 5)
+PRY,Gradient boosting,0.01935,Child mortality (under 5)
+PSE,Gradient boosting,0.07034,Child mortality (under 5)
+QAT,Gradient boosting,0.04437,Child mortality (under 5)
+ROU,Gradient boosting,0.0631,Child mortality (under 5)
+RUS,Gradient boosting,0.05408,Child mortality (under 5)
+RWA,Gradient boosting,0.3672,Child mortality (under 5)
+SAU,Gradient boosting,0.04271,Child mortality (under 5)
+SDN,Gradient boosting,0.3656,Child mortality (under 5)
+SEN,Gradient boosting,0.2716,Child mortality (under 5)
+SGP,Gradient boosting,0.01709,Child mortality (under 5)
+SLB,Gradient boosting,0.0834,Child mortality (under 5)
+SLE,Gradient boosting,0.2378,Child mortality (under 5)
+SLV,Gradient boosting,0.02825,Child mortality (under 5)
+SSD,Gradient boosting,7.72,Child mortality (under 5)
+STP,Gradient boosting,0.1411,Child mortality (under 5)
+SVK,Gradient boosting,0.04572,Child mortality (under 5)
+SVN,Gradient boosting,0.008302,Child mortality (under 5)
+SWE,Gradient boosting,0.02206,Child mortality (under 5)
+SWZ,Gradient boosting,0.7782,Child mortality (under 5)
+SYC,Gradient boosting,0.1165,Child mortality (under 5)
+SYR,Gradient boosting,1.242,Child mortality (under 5)
+TCA,Gradient boosting,0.006069,Child mortality (under 5)
+TCD,Gradient boosting,0.04202,Child mortality (under 5)
+TGO,Gradient boosting,0.07312,Child mortality (under 5)
+THA,Gradient boosting,0.04169,Child mortality (under 5)
+TJK,Gradient boosting,0.1298,Child mortality (under 5)
+TKM,Gradient boosting,0.4075,Child mortality (under 5)
+TON,Gradient boosting,0.0302,Child mortality (under 5)
+TTO,Gradient boosting,0.05558,Child mortality (under 5)
+TUN,Gradient boosting,0.06584,Child mortality (under 5)
+TUR,Gradient boosting,0.01775,Child mortality (under 5)
+TUV,Gradient boosting,0.02802,Child mortality (under 5)
+TZA,Gradient boosting,0.2492,Child mortality (under 5)
+UGA,Gradient boosting,0.1631,Child mortality (under 5)
+UKR,Gradient boosting,0.01393,Child mortality (under 5)
+URY,Gradient boosting,0.01404,Child mortality (under 5)
+USA,Gradient boosting,0.05738,Child mortality (under 5)
+UZB,Gradient boosting,0.1552,Child mortality (under 5)
+VCT,Gradient boosting,0.08864,Child mortality (under 5)
+VEN,Gradient boosting,0.4316,Child mortality (under 5)
+VGB,Gradient boosting,0.1402,Child mortality (under 5)
+VNM,Gradient boosting,0.08271,Child mortality (under 5)
+VUT,Gradient boosting,0.1013,Child mortality (under 5)
+WSM,Gradient boosting,0.5119,Child mortality (under 5)
+YEM,Gradient boosting,0.2693,Child mortality (under 5)
+ZAF,Gradient boosting,0.4051,Child mortality (under 5)
+ZMB,Gradient boosting,0.6604,Child mortality (under 5)
+ZWE,Gradient boosting,1.193,Child mortality (under 5)
