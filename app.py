@@ -209,7 +209,7 @@ with tab_overview:
         if snap.empty:
             st.info("No data for this year. Try another year in the sidebar.")
         else:
-            st.plotly_chart(world_map(snap, ind, globe), use_container_width=True)
+            st.plotly_chart(world_map(snap, ind, globe), width="stretch")
             tip = "Drag the globe to spin it, scroll to zoom. " if globe else ""
             st.caption(f"{tip}Grey countries have no data for {year}. Source: {ind.source}.")
     else:
@@ -218,7 +218,7 @@ with tab_overview:
             st.info("Not enough years of data for a time-lapse. Try a later year.")
         else:
             st.subheader(f"{name}, {frames[0]} → {frames[-1]}")
-            st.plotly_chart(timelapse_map(df, ind, globe, frames), use_container_width=True)
+            st.plotly_chart(timelapse_map(df, ind, globe, frames), width="stretch")
             st.caption(
                 f"Press ▶ to play {len(frames)} snapshots. The colour scale is fixed across all years, so colours "
                 f"can be compared between frames. Grey = no data that year. Source: {ind.source}."
@@ -237,9 +237,9 @@ with tab_rank:
         top, bottom = ranking(df, year, ind.higher_is_better)
         left, right = st.columns(2)
         left.markdown(f"**{ind.top_label()}**")
-        left.dataframe(top[["country", "value"]].rename(columns={"value": ind.unit}), hide_index=True, use_container_width=True)
+        left.dataframe(top[["country", "value"]].rename(columns={"value": ind.unit}), hide_index=True, width="stretch")
         right.markdown(f"**{ind.bottom_label()}**")
-        right.dataframe(bottom[["country", "value"]].rename(columns={"value": ind.unit}), hide_index=True, use_container_width=True)
+        right.dataframe(bottom[["country", "value"]].rename(columns={"value": ind.unit}), hide_index=True, width="stretch")
         st.caption(f"Ranked from {len(snap)} countries with data for {year}. Ties are listed alphabetically.")
 
     start = max(int(years[0]), year - 20)
@@ -255,7 +255,7 @@ with tab_rank:
                     "start_value": str(start), "end_value": str(year), "pct_change": "% change"},
         )
         fig_bar.update_layout(height=380, yaxis={"autorange": "reversed"})
-        st.plotly_chart(fig_bar, use_container_width=True)
+        st.plotly_chart(fig_bar, width="stretch")
         note = f"Compared {countries_compared(df, start, year)} countries with data in both {start} and {year}. Change = value in {year} minus value in {start}."
         if ind.higher_is_better is False:
             note += f" For {ind.short}, a fall is an improvement."
@@ -302,7 +302,7 @@ with tab_profile:
             fig = px.line(line, x="year", y="value", color="series", labels={"value": INDICATORS[iname].unit, "year": "Year", "series": ""})
             fig.update_traces(selector=dict(name="Median of all countries"), line=dict(dash="dot"))
             fig.update_layout(height=280, margin=dict(l=0, r=0, t=10, b=0), legend=dict(orientation="h", y=-0.25))
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
 
     csv_button(
         prof.rename(columns={"latest_value": "latest value", "median_all_countries": "median of all countries (same year)",
@@ -325,7 +325,7 @@ with tab_compare:
             fig_cmp = px.bar(shown, x="value", y="country", orientation="h", text_auto=".1f",
                              labels={"value": ind.unit, "country": ""})
             fig_cmp.update_layout(height=60 + 40 * len(shown), yaxis={"autorange": "reversed"})
-            st.plotly_chart(fig_cmp, use_container_width=True)
+            st.plotly_chart(fig_cmp, width="stretch")
         if missing:
             st.caption(f"No {year} data for: {', '.join(missing)}.")
 
@@ -334,7 +334,7 @@ with tab_compare:
         fig_line = px.line(trend, x="year", y="value", color="country", labels={"value": ind.unit, "year": "Year", "country": ""})
         fig_line.add_vline(x=year, line_dash="dot", opacity=0.5)
         fig_line.update_layout(height=420)
-        st.plotly_chart(fig_line, use_container_width=True)
+        st.plotly_chart(fig_line, width="stretch")
         st.caption(f"Same unit ({ind.unit}) for every country. The dotted line marks {year}.")
         csv_button(
             trend[["country", "code", "year", "value"]].rename(columns={"value": ind.unit}),
@@ -370,7 +370,7 @@ with tab_rel:
                 mode="lines", name="Linear trend", line=dict(dash="dash"),
             ))
         fig_sc.update_layout(height=480)
-        st.plotly_chart(fig_sc, use_container_width=True)
+        st.plotly_chart(fig_sc, width="stretch")
 
         strength = correlation_strength(r)
         scale = " (spending on a log scale)" if log_x else ""
