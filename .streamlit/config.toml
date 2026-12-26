@@ -5,6 +5,8 @@ backgroundColor = "#0b1220"
 secondaryBackgroundColor = "#111a2e"
 textColor = "#e6edf3"
 font = "sans serif"
+# Checked for colour-blind readers on this background
+chartCategoricalColors = ["#338ced", "#e76624", "#00a888", "#d28e05", "#e24d8b", "#0aac23", "#9887ef", "#eb6263"]
 
 [browser]
 gatherUsageStats = false

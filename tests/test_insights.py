@@ -1,4 +1,5 @@
 from conftest import make
+
 from src.data import insights, timelapse_years
 from src.indicators import INDICATORS
 

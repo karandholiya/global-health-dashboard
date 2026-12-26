@@ -1,6 +1,6 @@
 import numpy as np
-
 from conftest import make
+
 from src.data import biggest_change, countries_compared, ranking
 
 LIFE = make([("France", 2020, 82.0), ("India", 2020, 70.0), ("Chad", 2020, 52.0), ("Japan", 2020, 84.0)])

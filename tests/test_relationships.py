@@ -2,8 +2,8 @@ import math
 
 import numpy as np
 import pandas as pd
-
 from conftest import make
+
 from src.data import correlation, correlation_strength, merge_indicators
 
 SPEND = make([("A", 2020, 100.0), ("B", 2020, 1000.0), ("C", 2020, 10000.0), ("D", 2020, 500.0)])

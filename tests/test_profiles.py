@@ -1,6 +1,7 @@
 import math
 
 from conftest import make
+
 from src.data import compare_countries, country_profile
 
 LIFE = make([("India", 2019, 70.0), ("India", 2021, 67.0), ("France", 2021, 82.0), ("Chad", 2021, 52.0)])
