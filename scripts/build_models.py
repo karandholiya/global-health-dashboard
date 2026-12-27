@@ -5,6 +5,8 @@ Run with:  python -m scripts.build_models   (needs requirements-dev.txt)
 
 from __future__ import annotations
 
+import os
+
 import pandas as pd
 
 from src.clusters import PROFILE_INDICATORS, assign_groups, group_number_scores, latest_values, standardise
@@ -12,6 +14,10 @@ from src.data import load_indicator
 from src.forecast import FORECAST_INDICATORS, backtest, forecast_table, to_matrix
 from src.indicators import INDICATORS
 from src.results import save
+
+# These models are small. Sharing them between many processor threads takes far longer than using two.
+# This works because scikit-learn is only loaded later, inside the functions that need it.
+os.environ.setdefault("OMP_NUM_THREADS", "2")
 
 
 def build_forecasts() -> tuple[dict[str, pd.DataFrame], dict]:
