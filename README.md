@@ -105,7 +105,7 @@ streamlit run app.py
 
 ```bash
 pip install -r requirements-dev.txt
-pytest -q                            # 158 tests, no internet needed
+python -m pytest -q                  # 164 tests, no internet needed
 ruff check .                         # code style
 python -m scripts.refresh_snapshot   # download the newest data
 python -m scripts.build_models       # recompute forecasts and groups
@@ -129,7 +129,7 @@ global-health-dashboard/
 │   └── results.py      # Reads and writes the precomputed results
 ├── scripts/            # Refresh the data, rebuild the results
 ├── data/               # Stored data and results
-├── tests/              # 158 tests
+├── tests/              # 164 tests
 └── .github/workflows/  # Tests on every push, weekly data refresh
 ```
 
