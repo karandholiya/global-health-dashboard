@@ -49,3 +49,10 @@ def test_values_are_formatted_with_unit_and_decimals():
 def test_gap_between_percentages_is_in_percentage_points():
     assert INDICATORS["Adult obesity"].fmt_gap(5) == "5.0 percentage points"
     assert INDICATORS["Life expectancy"].fmt_gap(5) == "5.0 years"
+
+
+def test_ranking_order_follows_the_better_direction():
+    life, mortality, gdp = (INDICATORS[n] for n in ("Life expectancy", "Child mortality (under 5)", "GDP per capita"))
+    assert (life.has_direction, life.sort_descending) == (True, True)
+    assert (mortality.has_direction, mortality.sort_descending) == (True, False)  # lowest mortality comes first
+    assert (gdp.has_direction, gdp.sort_descending) == (False, True)

@@ -1,11 +1,12 @@
 """Checks on the stored forecasts and groups, so wrong results cannot be deployed."""
 
+import pandas as pd
 import pytest
 
 from src.clusters import N_GROUPS, PROFILE_INDICATORS
 from src.data import load_indicator
 from src.forecast import BOOSTING, END_YEAR, FORECAST_INDICATORS, NAIVE, TREND
-from src.results import load_backtest, load_table
+from src.results import load_backtest, load_table, save
 
 
 @pytest.mark.parametrize("name", FORECAST_INDICATORS)
@@ -42,3 +43,10 @@ def test_every_group_has_countries_and_no_missing_values():
     assert set(groups["group"]) == set(range(1, N_GROUPS + 1))
     assert groups[list(PROFILE_INDICATORS)].notna().all().all()
     assert len(groups) >= 150
+
+
+def test_saved_results_can_be_read_back(tmp_path):
+    table = pd.DataFrame({"code": ["FRA", "CIV"], "country": ["France", "Côte d'Ivoire"], "value": [83.25, 61.5]})
+    save({"groups": table}, {"Life expectancy": {"countries": 2}}, tmp_path / "new_folder")
+    pd.testing.assert_frame_equal(load_table("groups", tmp_path / "new_folder"), table)
+    assert load_backtest(tmp_path / "new_folder") == {"Life expectancy": {"countries": 2}}
